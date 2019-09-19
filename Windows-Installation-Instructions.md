@@ -24,6 +24,7 @@ npm install
 Open Cypress Debug Window
 
 npx cypress open
+
 Download Sublime
 Need a text editor?  Consider downloading Sublime.
 https://download.sublimetext.com/Sublime%20Text%20Build%203207%20x64%20Setup.exe
@@ -41,17 +42,16 @@ Chocolatey
 
 Installation Script
 
-PowerShell.exe -Command "Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))"
+`PowerShell.exe -Command "Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))"`
+
 The above one-liner will typically work to install Chocolatey package manager. If it does not, please view the installation documentation here:
 
 https://chocolatey.org/docs/installation
 
 
 Installing MySQL and Sed using Chocolatey
-choco install mysql-cli
-
-
-choco install sed
+`choco install mysql-cli`
+`choco install sed`
 
 Typically, Chocolatey will add these binaries into your $PATH automatically.
 
