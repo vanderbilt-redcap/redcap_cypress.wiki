@@ -4,4 +4,4 @@
 
 * **set_user_type** ( admin, standard) - set the current user session to an admin user or a standard user
 
-* **mysql_db **- inject a custom SQL seed into the database
+* **mysql_db** - inject a custom SQL seed into the database
