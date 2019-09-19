@@ -68,7 +68,7 @@ However, in case you need to build Chocolatey from source, you can add in these 
 
 
 
-**Failing?**
+## **Chocolatey Installation Failing?**
 
 If Chocolatey Installations fail, you can try older versions by downloading the source:
 
