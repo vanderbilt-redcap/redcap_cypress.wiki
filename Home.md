@@ -2,6 +2,6 @@ This REDCap Cypress Testing Framework is cross-platform compatible, but there ar
 
 Please follow the appropriate Wiki below based upon your environment:
 
--[Mac Installation Instructions](https://github.com/aldefouw/redcap_cypress/wiki/Mac-Installation-Instructions)
+- [Mac Installation Instructions](https://github.com/aldefouw/redcap_cypress/wiki/Mac-Installation-Instructions)
 
--[Windows Installation Instructions](https://github.com/aldefouw/redcap_cypress/wiki/Windows-Installation-Instructions)
+- [Windows Installation Instructions](https://github.com/aldefouw/redcap_cypress/wiki/Windows-Installation-Instructions)
