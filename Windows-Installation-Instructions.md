@@ -38,9 +38,9 @@ https://github.com/aldefouw/redcap_cypress
 
 For database seeding, you will need to have MySQL CLI and Sed installed.  You will likely want to use a package manager to download these if you do not have them installed already.
 
-Chocolatey
+## **Chocolatey**
 
-Installation Script
+**Installation Script**
 
 `PowerShell.exe -Command "Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))"`
 
