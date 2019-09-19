@@ -1,7 +1,8 @@
 Download Docker
 Only download Docker if you plan to use Docker to create your REDCap test instance.
 
-https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe
+`https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe`
+
 Docker for Windows is known to run on Windows 10 Pro / 1809 / 17763.678.
 
 Download GitHub Desktop
