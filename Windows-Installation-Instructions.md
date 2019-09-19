@@ -51,6 +51,7 @@ https://chocolatey.org/docs/installation
 
 Installing MySQL and Sed using Chocolatey
 `choco install mysql-cli`
+
 `choco install sed`
 
 Typically, Chocolatey will add these binaries into your $PATH automatically.
