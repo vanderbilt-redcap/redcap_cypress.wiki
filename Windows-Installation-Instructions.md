@@ -1,7 +1,7 @@
 ## **Download Docker**
 
+If you need to setup a test environment, Docker is a good way to go.
 Only download Docker if you plan to use Docker to create your REDCap test instance.
-
 
 [https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe](https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe)
 
