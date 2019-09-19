@@ -1,3 +1,3 @@
-[Mac Configuration Instructions](https://github.com/aldefouw/redcap_cypress/wiki/Mac-Configuration-Instructions)
+[Mac Installation Instructions](https://github.com/aldefouw/redcap_cypress/wiki/Mac-Installation-Instructions)
 
-[Windows Configuration Instructions](https://github.com/aldefouw/redcap_cypress/wiki/Windows-Configuration-Instructions)
+[Windows Installation Instructions](https://github.com/aldefouw/redcap_cypress/wiki/Windows-Installation-Instructions)
