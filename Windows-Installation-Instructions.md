@@ -56,7 +56,7 @@ The above one-liner will typically work to install Chocolatey package manager. I
 https://chocolatey.org/docs/installation
 
 
-`**Installing MySQL and Sed using Chocolatey**`
+## **Installing MySQL and Sed using Chocolatey**
 
 `choco install mysql-cli`
 
