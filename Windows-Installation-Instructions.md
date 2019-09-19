@@ -1,13 +1,15 @@
 Download Docker
 Only download Docker if you plan to use Docker to create your REDCap test instance.
 
-`https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe`
+[https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe](https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe)
 
 Docker for Windows is known to run on Windows 10 Pro / 1809 / 17763.678.
 
 Download GitHub Desktop
-https://central.github.com/deployments/desktop/desktop/latest/win32
-https://git-scm.com/download/win
+[https://central.github.com/deployments/desktop/desktop/latest/win32](https://central.github.com/deployments/desktop/desktop/latest/win32)
+
+[https://git-scm.com/download/win]
+(https://git-scm.com/download/win)
 
 Download Node.js
 https://nodejs.org/dist/v12.9.1/node-v12.9.1-x64.msi
