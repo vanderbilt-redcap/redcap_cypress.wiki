@@ -3,38 +3,140 @@ The following are pre-requisites you'll need before using this framework.
 
 ***
 
-**1. Test Instance of REDCap running on HTTP**
+## **1. Test Instance of REDCap running on HTTP**
 
 To work with this framework, you'll need a running, local TEST instance of REDCap.  
 
 _Please do **NOT** use your DEVELOPMENT instance of REDCap because this framework depends upon being able to setup and teardown your TEST database._
 
-You may use any method you want to have a local REDCap TEST instance.  However, the easiest way to get a TEST instance of REDCap is likely to spin up a DOCKER container.
+You may use any method you want to have a local REDCap TEST instance.  
+
+However, the easiest way to get a TEST instance of REDCap is likely to spin up a DOCKER container.
 
 
 ***
 
-**2. Git**
+
+  ### **Docker Installation Packages**
+
+  You will need Docker running on your operating system in order to run Docker containers on your machine.  Please download one of the following depending upon your system's operating system.
+
+  **MacOSX**
+
+  _Docker for Mac is known to run on OSX >= 10.12._
+
+  [https://download.docker.com/mac/stable/Docker.dmg ](https://download.docker.com/mac/stable/Docker.dmg )
+
+  **Windows**
+
+  Docker for Windows is known to run on Windows 10 Pro 64-bit / 1809 / 17763.678.
+
+  [https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe](https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe)
+
+
+***
+
+### **Docker Container Configurations**
+
+You will additionally need a Docker repository that contains a configuration file to setup and tear down your local TEST environment.  Please download one of the following.
+
+**REDCap Docker Compose** by Andy Martin
+
+https://github.com/123andy/redcap-docker-compose
+
+Features automated, step-by-step installation process to install REDCap.
+
+**REDCap Docker** by Adam De Fouw
+
+https://github.com/aldefouw/redcap_docker
+
+A barebones Docker container that features tmpfs database configuration for fast testing.
+
+
+***
+
+## **2. Git**
 
 In order to contribute to the repository, please have a running local copy of Git installed.
 
-
+[https://git-scm.com/book/en/v2/Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 ***
 
-**3. NodeJS**
+## **3. NodeJS**
 
 The Cypress environment is installed using the NPM package manager.  You will need NodeJS installed on your machine in order to install of the Cypress dependencies.
 
+[https://nodejs.org/en/download/](https://nodejs.org/en/download/)
+
 
 ***
 
-**4. Sed & MySQL CLI binaries**
+## **4. Sed & MySQL CLI binaries**
 
-Sed is used for Regular Expression matching against your database and is heavily involved in the database seeding process.  MySQL CLI is used to import the SQL files into your TEST database.  
+Sed is used for Regular Expression matching against your database and is heavily involved in the database seeding process.  
 
+MySQL CLI is used to import the SQL files into your TEST database.  
 
-MacOSX typically has Sed binaries available by default.  
+## **MacOSX**
+
+MacOSX typically has Sed and MySQL CLI binaries available by default.  If not, you can use a package manager such a Homebrew to install them.
+
+## **Windows**
 
 For Windows Machines, it's recommended that you use the Chocolatey package manager to download and install Sed & MySQL CLI.
 
 Please note that these binaries also need to be available in your OS environment $PATH.
+
+## **Chocolatey**
+
+**Installation Script**
+
+`PowerShell.exe -Command "Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))"`
+
+The above one-liner will typically work to install Chocolatey package manager. If it does not, please view the installation documentation here:
+
+https://chocolatey.org/docs/installation
+
+
+## **Installing MySQL and Sed using Chocolatey**
+
+`choco install mysql-cli`
+
+`choco install sed`
+
+Typically, Chocolatey will add these binaries into your $PATH automatically.
+
+However, in case you need to build Chocolatey from source, you can add in these paths to the system $PATH manually. (You do so by navigating to "Advanced System Settings" > "Environment Variables" in the Advanced tab of the System Properties window. These utilities need to be a part of your path because these two binaries are used in the database seeding process.)
+
+
+
+## **Chocolatey Installation Failing?**
+
+If Chocolatey Installations fail, you can try older versions by downloading the source:
+
+https://github.com/chocolatey/choco
+
+
+
+Then you can build on the local system by downloading the repo and running build.bat.
+
+
+
+From there, you need to point chocolatey executables appropriately through Environment Variables on the system.
+
+
+
+Advanced System Settings → Environment Variables
+
+
+
+ChocolateyLastPathUpdate → Current Timestamp
+
+ChocolateyInstall → This is the path where the build install files are located.  It would be inside \choco\build_output\chocolatey\ ...
+
+
+
+Also need to add the ChocolatelyInstall path to the system PATH.
+
+
+Also  \choco\build_output\chocolatey\bin\ to the system PATH.
