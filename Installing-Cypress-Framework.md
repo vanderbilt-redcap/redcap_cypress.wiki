@@ -1,27 +1,35 @@
 
-**Pre-Requisites to Running REDCap Cypress Test Framework**
+# **Pre-Requisites**
 
 
 The following are pre-requisites you'll need before using this framework.
 
 
-**1. Test Instance of REDCap running on HTTP**
+***
 
+**1. Test Instance of REDCap running on HTTP**
 To work with this framework, you'll need a running, local TEST instance of REDCap.  
 
 Please do NOT use your DEVELOPMENT instance of REDCap because this framework depends upon being able to setup and teardown your TEST database.
 
-The easiest way to get a TEST instance of REDCap is to spin up a DOCKER container.
+You may use any method you want to have a local REDCap TEST instance.  However, the easiest way to get a TEST instance of REDCap is likely to spin up a DOCKER container.
 
+
+***
 
 **2. Git**
 
 In order to contribute to the repository, please have a running local copy of Git installed.
 
 
+***
+
 **3. NodeJS**
 
 The Cypress environment is installed using the NPM package manager.  You will need NodeJS installed on your machine in order to install of the Cypress dependencies.
+
+
+***
 
 **4. Sed & MySQL CLI binaries**
 
