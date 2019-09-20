@@ -8,9 +8,10 @@ The following are pre-requisites you'll need before using this framework.
 ***
 
 **1. Test Instance of REDCap running on HTTP**
+
 To work with this framework, you'll need a running, local TEST instance of REDCap.  
 
-Please do NOT use your DEVELOPMENT instance of REDCap because this framework depends upon being able to setup and teardown your TEST database.
+_Please do **NOT** use your DEVELOPMENT instance of REDCap because this framework depends upon being able to setup and teardown your TEST database._
 
 You may use any method you want to have a local REDCap TEST instance.  However, the easiest way to get a TEST instance of REDCap is likely to spin up a DOCKER container.
 
@@ -40,3 +41,4 @@ MacOSX typically has Sed binaries available by default.
 
 For Windows Machines, it's recommended that you use the Chocolatey package manager to download and install Sed & MySQL CLI.
 
+Please note that these binaries also need to be available in your OS environment $PATH.
