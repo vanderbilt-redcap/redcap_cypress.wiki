@@ -5,7 +5,7 @@
 The following are pre-requisites you'll need before using this framework.
 
 
-1. Test Instance of REDCap running on HTTP
+**1. Test Instance of REDCap running on HTTP**
 
 To work with this framework, you'll need a running, local TEST instance of REDCap.  
 
@@ -14,16 +14,16 @@ Please do NOT use your DEVELOPMENT instance of REDCap because this framework dep
 The easiest way to get a TEST instance of REDCap is to spin up a DOCKER container.
 
 
-2. Git
+**2. Git**
 
 In order to contribute to the repository, please have a running local copy of Git installed.
 
 
-3. NodeJS
+**3. NodeJS**
 
 The Cypress environment is installed using the NPM package manager.  You will need NodeJS installed on your machine in order to install of the Cypress dependencies.
 
-4. Sed & MySQL CLI binaries
+**4. Sed & MySQL CLI binaries**
 
 Sed is used for Regular Expression matching against your database and is heavily involved in the database seeding process.  MySQL CLI is used to import the SQL files into your TEST database.  
 
