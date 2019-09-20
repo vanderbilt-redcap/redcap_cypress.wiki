@@ -1,7 +1,3 @@
-
-# **Pre-Requisites**
-
-
 The following are pre-requisites you'll need before using this framework.
 
 
