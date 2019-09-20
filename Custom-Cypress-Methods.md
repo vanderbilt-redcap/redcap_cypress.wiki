@@ -1,3 +1,7 @@
+These are the custom methods that are added into the Cypress framework and available to you via this repository.
+
+They'll assist you in testing REDCap.
+
 * **visit_version** - visit a REDCap page that requires a specific version number in the URL
 
 * **visit_base** - visit a REDCap page that does not require a specific version in the URL
