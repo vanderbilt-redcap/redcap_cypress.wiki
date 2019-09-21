@@ -74,18 +74,22 @@ A barebones Docker container that features tmpfs database configuration for fast
 In order to contribute to the repository, please have a running local copy of Git installed.
 
 [https://git-scm.com/book/en/v2/Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
+Git will allow you to contribute commits to the codebase.  Although a Git tutorial is outside the scope of this documentation, learning Git is a useful skill for software developers and dev ops professionals alike.
+
 ***
 
 ## **3. NodeJS**
 
 The Cypress environment is installed using the NPM package manager.  You will need NodeJS installed on your machine in order to install of the Cypress dependencies.
 
-[https://nodejs.org/en/download/](https://nodejs.org/en/download/)
+Although there are several ways to download NodeJS through various package managers (which you are welcome to use if you prefer), below is a link to the standard installation method:
 
+[https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 
 ***
 
-## **4. Sed & MySQL CLI binaries**
+## **4. Sed (Stream Editor) & MySQL CLI binaries**
 
 Sed is used for Regular Expression matching against your database and is heavily involved in the database seeding process.  
 
