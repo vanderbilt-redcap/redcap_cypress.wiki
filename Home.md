@@ -2,6 +2,8 @@ This document is a work-in-progress, and we are open to suggestions.
 
 If you have suggestions about how to improve this documentation, please contact aldefouw@medicine.wisc.edu or open a pull request.
 
+# Required Reading
+
 ## [Pre-Requisites to Using & Installing Framework](https://github.com/aldefouw/redcap_cypress/wiki/Pre-Requisites-to-Using-&-Installing-Framework)
 
 Start here if you've never installed the REDCap Cypress Test Framework before.
@@ -13,6 +15,9 @@ How to install the Cypress framework on your local machine.
 ## [Run the REDCap Cypress Test Suite](https://github.com/aldefouw/redcap_cypress/wiki/Run-the-REDCap-Cypress-Test-Suite)
 
 How to run the REDCap Cypress Test Suite.
+
+
+# Additional Learning
 
 ## [Custom Cypress Methods](https://github.com/aldefouw/redcap_cypress/wiki/Custom-Cypress-Methods)
 
