@@ -1,4 +1,4 @@
-This document is a work-in-progress and we are open to suggestions.  
+This document is a work-in-progress, and we are open to suggestions.  
 
 If you have suggestions about how to improve these documentations, please contact aldefouw@medicine.wisc.edu or open a pull request.
 
