@@ -171,7 +171,7 @@ https://github.com/chocolatey/choco
 Then you can build on the local system by downloading the repo and running the following:
 
 ```
-build.bat
+C:\path\to\download\choco\build.bat
 ```
 
 
