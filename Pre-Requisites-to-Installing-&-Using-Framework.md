@@ -118,7 +118,7 @@ For example, assume your MySQL CLI path provided is the following:
   }
 ```
 
-Please note that **if your container name ever changes, it will prevent seeds from injecting**.  
+**If your container name ever changes, the framework will be unable to execute MySQL CLI commands and your tests will fail because seeds were not injected**.  
 
 For this reason, we highly recommend simply installing MySQL CLI on your host machine instead.
 
