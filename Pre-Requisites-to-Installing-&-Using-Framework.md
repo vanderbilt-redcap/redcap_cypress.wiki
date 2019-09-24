@@ -116,9 +116,13 @@ Please note that these binaries also need to be available in your OS environment
 
 **Installation Script**
 
-`PowerShell.exe -Command "Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))"`
+```
+PowerShell.exe -Command "Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))"
+```
 
-The above one-liner will typically work to install Chocolatey package manager. If it does not, please view the installation documentation here:
+The above one-liner will typically work to install Chocolatey package manager. 
+
+If it does not, please view the installation documentation here:
 
 https://chocolatey.org/docs/installation
 
