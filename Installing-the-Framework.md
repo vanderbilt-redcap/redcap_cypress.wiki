@@ -2,7 +2,7 @@ Provided you have already installed the Pre-Requisites, installation of the REDC
 
 ## MacOSX
 
-## Open Terminal
+Open Terminal and issue the following commands:
 
 ```
 cd /path/to/your/redcap_cypress/folder/
