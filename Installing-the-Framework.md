@@ -7,5 +7,4 @@ Provided you have already installed the Pre-Requisites, installation of the REDC
 ```
 cd /path/to/your/redcap_cypress/folder/
 npm install
-
 ```
