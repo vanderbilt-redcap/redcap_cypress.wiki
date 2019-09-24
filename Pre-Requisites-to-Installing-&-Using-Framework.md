@@ -105,9 +105,9 @@ Note: If you have a non-standard path for MySQL (or MySQL CLI isn't part of your
 
 You can also use your Docker container's MySQL CLI, if it exists.  Be aware, however, that the names of your containers can change when you run your containers through a docker-compose command.
 
-For example, assume your MySQL CLI command is the following:
+For example, assume your MySQL CLI path provided is the following:
 ```
-docker exec -i my-container-name mysql
+{ "mysql" : { path: "docker exec -i my-container-name mysql" } }
 ```
 
 If your container name ever changes, it will prevent seeds from injecting.  For this reason, we highly recommend simply installing MySQL CLI on your local host machine.
