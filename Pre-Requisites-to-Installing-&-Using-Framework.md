@@ -95,7 +95,9 @@ Sed is used for Regular Expression matching against your database and is heavily
 
 MySQL CLI is used to import the SQL files into your TEST database.  
 
-(Note: If you're using a REDCap Test container (like Docker) that contains MySQL CLI, you are welcome to point the REDCap Cypress framework at that container through the { "mysql" : { path: "path/to/mysql/here" } object in the cypress.env.json file instead of installing MySQL CLI locally.  This is a more complicated method of injecting the SQL data but not necessarily a better one.)
+(Note: If you're using a REDCap Test container (like Docker) that contains MySQL CLI, you are welcome to point the REDCap Cypress framework at that container through the 
+`{ "mysql" : { path: "path/to/alternative/mysql/cli/here" } }`
+ object in the cypress.env.json file instead of installing MySQL CLI locally.  This is an alternative method of injecting the SQL data but not necessarily a better one.)
 
 ## **MacOSX**
 
