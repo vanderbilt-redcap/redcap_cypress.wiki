@@ -79,7 +79,7 @@ Git will allow you to contribute commits to the codebase.  Although a Git tutori
 
 ***
 
-## **3. NodeJS**
+## **3. NodeJS (to install the Cypress environment)**
 
 The Cypress environment is installed using the NPM package manager.  You will need NodeJS installed on your machine in order to install of the Cypress dependencies.
 
