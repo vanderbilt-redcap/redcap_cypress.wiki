@@ -2,7 +2,7 @@
 
 _**Please ensure that the following is true:**_
 
-1. [Test Instance of REDCap running and accessible via HTTP on host machine](#test-instance-of-redcap-running)
+1. [Test Instance of REDCap accessible via HTTP](#test-instance-of-redcap-running)
 2. [Git installed on your host machine](#git)
 3. [NodeJS installed on your host machine (dependency to install the Cypress environment)](#node_js)
 4. [Sed (Stream Editor) & MySQL CLI binaries installed on host machine](#sed_mysql_cli)
@@ -11,7 +11,7 @@ Detailed descriptions follow.
 
 ***
 
-## **1. Test Instance of REDCap**
+## **1. Test Instance of REDCap accessible via HTTP**
 
 To work with this framework, you'll need a running, local TEST instance of REDCap.  
 
