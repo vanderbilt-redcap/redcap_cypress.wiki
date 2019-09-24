@@ -1,4 +1,4 @@
-Provided you have already installed the Pre-Requisites, installation of the REDCap Cypress framework is quite simple.
+Provided you have already installed the [Pre-Requisites](https://github.com/aldefouw/redcap_cypress/wiki/Pre-Requisites-to-Using-&-Installing-Framework), installation of the REDCap Cypress framework is quite simple.
 
 ## MacOSX
 
