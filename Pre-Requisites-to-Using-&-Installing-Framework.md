@@ -1,9 +1,13 @@
-The following are pre-requisites you'll need before using this framework.
+# Overview
+
+_**Please ensure that the following is true:**_
 
 1. Test Instance of REDCap running on HTTP
 2. Git installed on your host machine
 3. NodeJS installed on your host machine (dependency to install the Cypress environment)
 4. Sed (Stream Editor) & MySQL CLI binaries installed on host machine
+
+Detailed descriptions follow.
 
 ***
 
