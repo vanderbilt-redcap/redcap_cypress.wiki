@@ -1,5 +1,5 @@
 # Sublime
-Need a text editor? Consider Sublime. 
+Looking for a friendly text editor? Consider Sublime. 
 
 ### MacOSX
 
