@@ -11,7 +11,7 @@ Detailed descriptions follow.
 
 ***
 
-## **1. Test Instance of REDCap running and accessible via HTTP on host machine**
+## **1. Test Instance of REDCap**
 
 To work with this framework, you'll need a running, local TEST instance of REDCap.  
 
