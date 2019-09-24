@@ -1,6 +1,6 @@
 This document is a work-in-progress, and we are open to suggestions.  
 
-If you have suggestions about how to improve these documentations, please contact aldefouw@medicine.wisc.edu or open a pull request.
+If you have suggestions about how to improve this documentation, please contact aldefouw@medicine.wisc.edu or open a pull request.
 
 ## [Pre-Requisites to Using & Installing Framework](https://github.com/aldefouw/redcap_cypress/wiki/Pre-Requisites-to-Using-&-Installing-Framework)
 
