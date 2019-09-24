@@ -107,7 +107,7 @@ You can also use your Docker container's MySQL CLI, if it exists.  Be aware, how
 
 For example, assume your MySQL CLI path provided is the following:
 ```
-{ "mysql" : { path: "docker exec -i my-container-name mysql" } }
+{ "mysql" : { path: "docker exec -i my-docker-container-name mysql" } }
 ```
 
 If your container name ever changes, it will prevent seeds from injecting.  For this reason, we highly recommend simply installing MySQL CLI on your local host machine.
