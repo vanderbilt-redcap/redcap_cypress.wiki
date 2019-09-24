@@ -11,3 +11,5 @@ Please read our Pre-Requites page to understand what pre-requisites there are to
 Please read this documentation to learn how to install the Cypress framework on your local machine.
 
 ## [Optional / Recommended Software](https://github.com/aldefouw/redcap_cypress/wiki/Optional-Recommended-Software) 
+
+Please read this documentation to learn about optional but recommended software that might aid in your testing endeavors.
