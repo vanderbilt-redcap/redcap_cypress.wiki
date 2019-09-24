@@ -201,3 +201,8 @@ Also need to add the ChocolatelyInstall path to the system PATH.
 
 
 Also  \choco\build_output\chocolatey\bin\ to the system PATH.
+
+
+***
+
+If you have completed installing / configuring all of the pre-requisites, please proceed to [Installing the Cypress Framework](https://github.com/aldefouw/redcap_cypress/wiki/Installing-the-Cypress-Framework).
