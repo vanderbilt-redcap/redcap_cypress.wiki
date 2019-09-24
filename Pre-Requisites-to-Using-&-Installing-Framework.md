@@ -1,5 +1,9 @@
 The following are pre-requisites you'll need before using this framework.
 
+1. Test Instance of REDCap running on HTTP
+2. Git installed on your host machine
+3. NodeJS installed on your host machine (dependency to install the Cypress environment)
+4. Sed (Stream Editor) & MySQL CLI binaries installed on host machine
 
 ***
 
@@ -69,7 +73,7 @@ A barebones Docker container that features tmpfs database configuration for fast
 
 ***
 
-## **2. Git installed (for version control)**
+## **2. Git installed on your host machine**
 
 In order to contribute to the repository, please have a running local copy of Git installed.
 
@@ -79,7 +83,7 @@ Git will allow you to contribute commits to the codebase.  Although a Git tutori
 
 ***
 
-## **3. NodeJS (to install the Cypress environment)**
+## **3. NodeJS installed on your host machine (dependency to install the Cypress environment)**
 
 The Cypress environment is installed using the NPM package manager.  You will need NodeJS installed on your machine in order to install of the Cypress dependencies.
 
@@ -89,7 +93,7 @@ Although there are several ways to download NodeJS through various package manag
 
 ***
 
-## **4. Sed (Stream Editor) & MySQL CLI binaries**
+## **4. Sed (Stream Editor) & MySQL CLI binaries installed on host machine**
 
 Sed is used for Regular Expression matching against your database and is heavily involved in the database seeding process.  
 
