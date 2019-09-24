@@ -1,8 +1,10 @@
-## Sublime
+# Sublime
 Need a text editor? Consider Sublime. 
 
-MacOSX
+### MacOSX
+
 https://download.sublimetext.com/Sublime%20Text%20Build%203207.dmg
 
-Windows 
+### Windows 
+
 https://download.sublimetext.com/Sublime%20Text%20Build%203207%20x64%20Setup.exe
