@@ -18,4 +18,4 @@ cd \path\to\your\redcap_cypress\folder\
 npm install
 ```
 
-Once Cypress has successfully installed, you are now ready to [Run the REDCap Cypress Test Suite](https://github.com/aldefouw/redcap_cypress/wiki/Run-The-REDCap-Cypress-Test-Suite).
+Once Cypress has successfully installed, proceed to [Run the REDCap Cypress Test Suite](https://github.com/aldefouw/redcap_cypress/wiki/Run-The-REDCap-Cypress-Test-Suite).
