@@ -97,7 +97,7 @@ MySQL CLI is used to import the SQL files into your TEST database.
 
 Both MySQL CLI & Sed need to be installed and available in your $PATH in order for the REDCap Cypress Test Framework to function correctly.
 
-If you're using a REDCap Test Instance through a container (like Docker) that contains MySQL CLI, and you'd prefer to use that MySQL CLI (rather than installing MySQL CLI locally), please point the REDCap Cypress framework at that container through the following object in the **cypress.env.json** file:
+If your REDCap Test Instance has MySQL CLI installed (as most Docker containers would), and you'd prefer to use that MySQL CLI instead of installing it on your host machine, please point the REDCap Cypress framework at that container through the following object in the **cypress.env.json** file:
 
 ```
 { "mysql" : { path: "path/to/alternative/mysql/cli/here" } }
