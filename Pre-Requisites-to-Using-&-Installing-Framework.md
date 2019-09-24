@@ -89,7 +89,7 @@ Git will allow you to contribute commits to the codebase.  Although a Git tutori
 
 ## **3. NodeJS installed on your host machine (dependency to install the Cypress environment)**
 
-The Cypress environment is installed using the NPM package manager.  You will need NodeJS installed on your machine in order to install of the Cypress dependencies.
+The Cypress environment is installed using the NPM package manager.  You will need NodeJS installed on your machine in order to install all of the Cypress dependencies.
 
 Although there are several ways to download NodeJS through various package managers (which you are welcome to use if you prefer), below is a link to the standard installation method:
 
