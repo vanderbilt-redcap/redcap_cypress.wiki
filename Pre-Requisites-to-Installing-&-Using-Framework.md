@@ -103,7 +103,7 @@ If you're using a REDCap Test Instance through a container (like Docker) that co
 { "mysql" : { path: "path/to/alternative/mysql/cli/here" } }
 ```
 
-This is an alternative method to installing MySQL CLI, but not necessarily a better method than installing MySQL CLI locally.
+This is an alternative option to installing MySQL CLI locally, but not necessarily a better option.
 
 ## **MacOSX**
 
