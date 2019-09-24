@@ -118,7 +118,9 @@ For example, assume your MySQL CLI path provided is the following:
   }
 ```
 
-If your container name ever changes, it will prevent seeds from injecting.  For this reason, we highly recommend simply installing MySQL CLI on your local host machine.
+Please note that **if your container name ever changes, it will prevent seeds from injecting**.  
+
+For this reason, we highly recommend simply installing MySQL CLI on your host machine instead.
 
 ## **MacOSX**
 
