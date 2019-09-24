@@ -168,8 +168,11 @@ https://github.com/chocolatey/choco
 
 
 
-Then you can build on the local system by downloading the repo and running build.bat.
+Then you can build on the local system by downloading the repo and running the following:
 
+```
+build.bat
+```
 
 
 From there, you need to point chocolatey executables appropriately through Environment Variables on the system.
