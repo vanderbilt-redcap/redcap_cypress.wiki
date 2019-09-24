@@ -7,3 +7,7 @@ If you have suggestions about how to improve this documentation, please contact 
 Please read our Pre-Requites page to understand what pre-requisites there are to installing and using the REDCap Cypress Test Framework.
 
 ## [Installing the Framework](https://github.com/aldefouw/redcap_cypress/wiki/Installing-the-Framework)
+
+Please read this documentation to learn how to install the Cypress framework on your local machine.
+
+## [Optional / Recommended Software](https://github.com/aldefouw/redcap_cypress/wiki/Optional-Recommended-Software) 
