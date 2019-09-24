@@ -103,8 +103,6 @@ If you're using a REDCap Test Instance through a container (like Docker) that co
 { "mysql" : { path: "path/to/alternative/mysql/cli/here" } }
 ```
 
-This is an alternative option to installing MySQL CLI locally, but not necessarily a better option.
-
 ## **MacOSX**
 
 MacOSX typically has Sed and MySQL CLI binaries available by default.  If not, you can use a package manager such a Homebrew to install them.
@@ -132,9 +130,10 @@ https://chocolatey.org/docs/installation
 
 ## **Installing MySQL and Sed using Chocolatey**
 
-`choco install mysql-cli`
-
-`choco install sed`
+```
+choco install mysql-cli
+choco install sed
+```
 
 Typically, Chocolatey will add these binaries into your $PATH automatically.
 
