@@ -69,7 +69,7 @@ A barebones Docker container that features tmpfs database configuration for fast
 
 ***
 
-## **2. Git installed for version control and branch management**
+## **2. Git installed (for version control)**
 
 In order to contribute to the repository, please have a running local copy of Git installed.
 
