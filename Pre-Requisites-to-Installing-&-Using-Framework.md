@@ -108,7 +108,14 @@ You can also use your Docker container's MySQL CLI, if it exists.  Be aware, how
 For example, assume your MySQL CLI path provided is the following:
 
 ```
-{ "mysql" : { path: "docker exec -i my-docker-container-name mysql" } }
+  "mysql": {
+    "host": "127.0.0.1",
+    "path": "docker exec -it db_container_name mysql",
+    "port": "3400",
+    "db_name": "redcap",
+    "db_user": "root",
+    "db_pass": "root"
+  }
 ```
 
 If your container name ever changes, it will prevent seeds from injecting.  For this reason, we highly recommend simply installing MySQL CLI on your local host machine.
