@@ -1,5 +1,2 @@
-Provided you have
+Provided you have already installed the Pre-Requisites, installation of the REDCap Cypress framework is quite simple.
 
-1. A running Test Instance of REDCap
-2. NodeJS installed 
-3. 
