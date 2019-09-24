@@ -8,3 +8,12 @@ Open a **Terminal** (bash) window and issue the following commands:
 cd /path/to/your/redcap_cypress/folder/
 npm install
 ```
+
+## Windows
+
+Open a PowerShell window and issue the following commands:
+
+```
+cd \path\to\your\redcap_cypress\folder\
+npm install
+```
