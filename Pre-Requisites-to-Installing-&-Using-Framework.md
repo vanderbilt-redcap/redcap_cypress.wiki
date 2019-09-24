@@ -118,9 +118,9 @@ For example, assume your MySQL CLI path provided is the following:
   }
 ```
 
-**If your container name ever changes, the framework will be unable to execute MySQL CLI commands and your tests will fail because seeds were not injected**.  
+**NOTE: If your container name ever changes, the framework will be unable to execute MySQL CLI commands and your tests will fail because seeds were not injected**.  You can change the path to reflect the new container name.
 
-For this reason, we highly recommend simply installing MySQL CLI on your host machine instead.
+However, since the stability of Docker container names can be low, we highly recommend simply installing MySQL CLI on your host machine instead so that you can simply point to the MySQL path and be done with it.
 
 ## **MacOSX**
 
