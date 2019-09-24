@@ -1,6 +1,6 @@
 This document is a work-in-progress, and we are open to suggestions.  
 
-If you have suggestions about how to improve this documentation, please contact aldefouw@medicine.wisc.edu or open a pull request.
+If you have suggestions about how to improve this documentation, please contact aldefouw@medicine.wisc.edu or open a [pull request](https://github.com/aldefouw/redcap_cypress/pulls).
 
 # Fast Start Guide
 
