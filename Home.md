@@ -11,6 +11,9 @@ Please read our Pre-Requites page to understand what pre-requisites there are to
 
 Please read this documentation to learn how to install the Cypress framework on your local machine.
 
+## [Run the REDCap Cypress Test Suite](https://github.com/aldefouw/redcap_cypress/wiki/Run-the-REDCap-Cypress-Test-Suite)
+
+Please read this documentation to learn how to run the REDCap Cypress Test Suite.
 
 ## [Custom Cypress Methods](https://github.com/aldefouw/redcap_cypress/wiki/Custom-Cypress-Methods)
 
