@@ -2,10 +2,10 @@
 
 _**Please ensure that the following is true:**_
 
-1. [Test Instance of REDCap accessible via HTTP](#test-instance-of-redcap-running)
-2. [Git installed on your host machine](#git)
-3. [NodeJS installed on your host machine (dependency to install the Cypress environment)](#node_js)
-4. [Sed (Stream Editor) & MySQL CLI binaries installed on host machine](#sed_mysql_cli)
+1. [Test Instance of REDCap accessible via HTTP](#1-test-instance-of-redcap-accessible-via-http)
+2. [Git installed on your host machine](#2-git-installed-on-your-host-machine)
+3. [NodeJS installed on your host machine (dependency to install the Cypress environment)](#3-nodejs-installed-on-your-host-machine-dependency-to-install-the-cypress-environment)
+4. [Sed (Stream Editor) & MySQL CLI binaries installed on host machine](#4-sed-stream-editor--mysql-cli-binaries-installed-on-host-machine)
 
 Detailed descriptions follow.
 
