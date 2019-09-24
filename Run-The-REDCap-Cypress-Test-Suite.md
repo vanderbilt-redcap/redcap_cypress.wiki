@@ -8,6 +8,7 @@ To launch it, issue the following command at your REDCap Cypress Test Suite fold
 npx cypress open
 ```
 
+
 Note: Please change your directory to the REDCap Cypress Test Suite folder if you have not by issuing a command like the following:
 
 ```
