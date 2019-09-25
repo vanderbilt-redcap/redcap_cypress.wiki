@@ -15,3 +15,12 @@ Note: Please change your directory to the REDCap Cypress Test Suite folder if yo
 cd /path/to/your/redcap_cypress/folder/
 ```
 
+
+## Headless Mode
+After your test suite is mature, it will be faster to run your tests in headless mode. 
+
+To do so, issue the following command:
+
+```
+npx cypress run
+```
