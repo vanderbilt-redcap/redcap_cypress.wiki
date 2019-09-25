@@ -75,6 +75,18 @@ https://github.com/aldefouw/redcap_docker
 A barebones Docker container that features tmpfs database configuration for fast testing.
 
 
+After you download one of these repositories and make sure that the docker-compose.yml file settings are correct, you can issue the following command:
+
+```
+docker-compose up
+````
+
+This command will spin up the container(s) that are defined within the repository.  Please note that if you'd like to daemonize your environment, you can issue a -d switch, as shown below:
+
+ ```
+docker-compose up -d
+````
+
 ***
 
 ## **2. Git installed on your host machine**
