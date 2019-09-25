@@ -97,6 +97,12 @@ In order to contribute to the repository, please have a running local copy of Gi
 
 Git will allow you to contribute commits to the codebase.  Although a Git tutorial is outside the scope of this documentation, learning Git is a useful skill for software developers and dev ops professionals alike.
 
+If you are used to a GUI, you might consider downloading the GitHub Desktop application which is a visual companion for Git.
+
+[Download Github Desktop for Mac](https://central.github.com/deployments/desktop/desktop/latest/darwin)
+
+[Download Github Desktop for Windows](https://central.github.com/deployments/desktop/desktop/latest/win32)
+
 ***
 
 ## **3. NodeJS installed on your host machine (dependency to install the Cypress environment)**
