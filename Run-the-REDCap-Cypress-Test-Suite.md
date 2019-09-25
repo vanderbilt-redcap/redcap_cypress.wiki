@@ -24,3 +24,5 @@ To do so, issue the following command:
 ```
 npx cypress run
 ```
+
+Note that headless mode is how the tests are always run in the Continuous Integration implementation.
