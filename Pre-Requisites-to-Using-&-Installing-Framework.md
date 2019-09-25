@@ -64,9 +64,6 @@ https://github.com/123andy/redcap-docker-compose
 Features automated, step-by-step installation process to install REDCap.
 
 ***
-OR
-***
-
 
 **REDCap Docker** by Adam De Fouw
 
