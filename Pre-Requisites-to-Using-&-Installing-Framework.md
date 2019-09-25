@@ -99,9 +99,9 @@ Git will allow you to contribute commits to the codebase.  Although a Git tutori
 
 If you are used to a GUI, you might consider downloading the GitHub Desktop application which is a visual companion for Git.
 
-[Download Github Desktop for Mac](https://central.github.com/deployments/desktop/desktop/latest/darwin)
+[Download GitHub Desktop for Mac](https://central.github.com/deployments/desktop/desktop/latest/darwin)
 
-[Download Github Desktop for Windows](https://central.github.com/deployments/desktop/desktop/latest/win32)
+[Download GitHub Desktop for Windows](https://central.github.com/deployments/desktop/desktop/latest/win32)
 
 ***
 
