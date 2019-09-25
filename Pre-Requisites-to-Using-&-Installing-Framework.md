@@ -17,9 +17,9 @@ To work with this framework, you'll need a running, local TEST instance of REDCa
 
 _Please do **NOT** use your DEVELOPMENT instance of REDCap because this framework depends upon being able to setup and teardown your TEST database._
 
-You may use any method you want to have a local REDCap TEST instance.  
+You may use any method you want to setup and configure a REDCap TEST instance.  
 
-However, the easiest way to get a TEST instance of REDCap is likely to spin up a DOCKER container.
+However, the easiest way to get a TEST instance of REDCap is likely to spin up a DOCKER container on your local host machine.
 
 
 ***
