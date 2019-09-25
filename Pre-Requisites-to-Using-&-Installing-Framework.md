@@ -73,6 +73,8 @@ A barebones Docker container that features tmpfs database configuration for fast
 
 ***
 
+## How to Start Docker Container
+
 After you download one of these repositories and make sure that the docker-compose.yml file settings are correct, you can issue the following command:
 
 ```
