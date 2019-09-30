@@ -154,7 +154,7 @@ MacOSX typically has Sed and MySQL CLI binaries available by default.  If not, y
 
 ## **Windows**
 
-For Windows Machines, it's recommended that you use the Chocolatey package manager to download and install Sed & MySQL CLI.
+For Windows Machines, it's recommended that you use the **Chocolatey** package manager to download and install **Sed & MySQL CLI**.
 
 Please note that these binaries also need to be available in your OS environment $PATH.
 
