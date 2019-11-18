@@ -136,13 +136,14 @@ For example, assume your MySQL CLI path provided is the following:
 ```
   "mysql": {
     "host": "127.0.0.1",
-    "path": "docker exec -i db_container_name mysql",
+    "path": "'docker exec -i db_container_name mysql'",
     "port": "3400",
     "db_name": "redcap",
     "db_user": "root",
     "db_pass": "root"
   }
 ```
+Please make note of the single quotes surrounding the Docker path name.  You need the single quotes around the command so that it is parsed as one argument for the command-line shell script**
 
 **NOTE: If your container name ever changes, the framework will be unable to execute MySQL CLI commands and your tests will fail because seeds were not injected**.  You can change the path to reflect the new container name.
 
