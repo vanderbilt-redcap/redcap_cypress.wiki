@@ -9,3 +9,5 @@ They'll assist you in testing REDCap.
 * **set_user_type** ( admin, standard) - set the current user session to an admin user or a standard user
 
 * **mysql_db** - inject a custom SQL seed into the database
+
+* **upload_data_dictionary** - provides an automated method to upload a data dictionary
