@@ -31,4 +31,4 @@ Optional but recommended software that might aid in your testing endeavors.
 
 # Automated Testing Initiative
 
-## [Meeting Minutes]
+## [Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
