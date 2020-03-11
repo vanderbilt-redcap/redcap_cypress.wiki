@@ -27,3 +27,8 @@ Learn about the custom Cypress methods available that will aid you in testing RE
 ## [Optional / Recommended Software](https://github.com/aldefouw/redcap_cypress/wiki/Optional-Recommended-Software) 
 
 Optional but recommended software that might aid in your testing endeavors.
+
+
+# Automated Testing Initiative
+
+## [Meeting Minutes]
