@@ -1,7 +1,7 @@
-[Home](https://github.com/aldefouw/redcap_cypress/wiki)
+* [Home](https://github.com/aldefouw/redcap_cypress/wiki)
 
 ### Core Testing Initiative
-[Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
+* [Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
 
 ### Quick-Start Guide
 * [Pre Requisites to Using & Installing Framework](https://github.com/aldefouw/redcap_cypress/wiki/Pre-Requisites-to-Using-&-Installing-Framework)
