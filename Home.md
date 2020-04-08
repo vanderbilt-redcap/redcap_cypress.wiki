@@ -29,4 +29,5 @@ Learn about the custom Cypress methods available that will aid you in testing RE
 Optional but recommended software that might aid in your testing endeavors.
 
 
-# Meeting Minutes
+# Core Testing Intiative
+## [Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
