@@ -14,12 +14,11 @@
 - Tintin Nguyen
 - Christopher Schubert
 
-## Marshfield Clinic: 
-
+Team Updates:
+# Marshfield Clinic: 
 **Christopher Kadolph and Krishna Upadhyay** are still moving forward on project.  Krishna is getting ready to submit a pull request for the code that he's written.  Adam De Fouw will work with them to get the pull request processed.
 
-## NIH:
-
+# NIH:
 **Tintin Nguyen and Christopher Schubert** are getting close to being ready to contribute to the project, but are busy with COVID-19 related tasks as well.
 
 ## Email Clarification
