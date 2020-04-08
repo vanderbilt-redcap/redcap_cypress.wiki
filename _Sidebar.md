@@ -1,6 +1,6 @@
 Home
 
-### Automated Test Initiative
+### Core Testing Initiative
 Meeting Minutes 
 
 ### Quick-Start Guide
