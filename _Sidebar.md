@@ -1,6 +1,6 @@
 Home
 
-### ## Automated Test Initiative
+### Automated Test Initiative
 Meeting Minutes 
 
 ### Quick-Start Guide
