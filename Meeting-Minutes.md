@@ -2,8 +2,8 @@
 
 ### Covered Topics
 
--> New priorities for many of us given COVID-19 pandemic
--> Determine whether we can keep project moving forward
+- New priorities for many of us given COVID-19 pandemic
+- Determine whether we can keep project moving forward
 
 ### Attendees:
 - Christopher Kadolph
@@ -12,7 +12,7 @@
 - Tintin Nguyen
 - Christopher Schubert
 
-### Status Updates from Teams
+# Status Updates from Teams
 
 ## Marshfield Clinic: 
 
