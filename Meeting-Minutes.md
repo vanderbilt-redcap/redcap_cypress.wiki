@@ -1,3 +1,31 @@
+04/08/2020
+
+### Covered Topics
+
+-> New priorities for many of us given COVID-19 pandemic
+-> Determine whether we can keep project moving forward
+
+### Attendees:
+- Christopher Kadolph
+- Leila Deering
+- John Crissey
+- Tintin Nguyen
+- Christopher Schubert
+
+### Status Updates from Teams
+
+## Marshfield Clinic: 
+
+**Christopher Kadolph and Krishna Upadhyay** are still moving forward on project.  Krishna is getting ready to submit a pull request for the code that he's written.  Adam De Fouw will work with them to get the pull request processed.
+
+## NIH:
+
+**Tintin Nguyen and Christopher Schubert** are getting close to being ready to contribute to the project, but are busy with COVID-19 related tasks as well.
+
+
+
+
+
 03/11/2020
 
 ## Agenda Topics
