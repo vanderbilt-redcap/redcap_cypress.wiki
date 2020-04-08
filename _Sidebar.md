@@ -1,4 +1,4 @@
-# REDCap Cypress Test Framework
+### REDCap Cypress Test Framework
 * [Home](https://github.com/aldefouw/redcap_cypress/wiki)
 
 ### Core Testing Initiative
