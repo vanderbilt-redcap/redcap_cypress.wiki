@@ -22,6 +22,10 @@
 
 **Tintin Nguyen and Christopher Schubert** are getting close to being ready to contribute to the project, but are busy with COVID-19 related tasks as well.
 
+## Email Clarification
+
+We will not test email if at all possible to avoid it because there are too many nuances and it's considered an external dependency.
+
 
 ---
 
