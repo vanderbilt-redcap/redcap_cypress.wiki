@@ -14,8 +14,6 @@
 - Tintin Nguyen
 - Christopher Schubert
 
-# Status Updates from Teams
-
 ## Marshfield Clinic: 
 
 **Christopher Kadolph and Krishna Upadhyay** are still moving forward on project.  Krishna is getting ready to submit a pull request for the code that he's written.  Adam De Fouw will work with them to get the pull request processed.
