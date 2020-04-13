@@ -1,4 +1,4 @@
-These are the custom methods that are added into the Cypress framework and available to you via this repository.
+These are the custom methods that are added into the REDCap Cypress Test Framework and available to you via this repository.
 
 They'll assist you in testing REDCap.
 
