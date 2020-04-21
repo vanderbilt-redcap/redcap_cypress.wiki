@@ -47,9 +47,11 @@ However, the easiest way to get a TEST instance of REDCap is likely to spin up a
 
   [https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe](https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe)
 
-_Docker Toolbox for Windows is an alternative option if you are running Windows 10 Home Edition._
+   _Docker Toolbox for Windows is an alternative option if you are running Windows 10 Home Edition._
 
-[https://github.com/docker/toolbox/releases](https://github.com/docker/toolbox/releases)
+   [https://github.com/docker/toolbox/releases](https://github.com/docker/toolbox/releases)
+
+   Note: Many of the Windows Docker installations require CPU virtualization flags (such as Vtx) to be enabled.  This may necessitate changing BIOS configurations.
 
 ***
 
