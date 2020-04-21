@@ -43,10 +43,13 @@ However, the easiest way to get a TEST instance of REDCap is likely to spin up a
 
   **Windows**
 
+  **Windows 10 Pro**
+
   _Docker for Windows is known to run on Windows 10 Pro 64-bit / 1809 / 17763.678._
 
   [https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe](https://download.docker.com/win/stable/Docker%20for%20Windows%20Installer.exe)
 
+   **Windows 10 Home**
 
    _Docker Toolbox for Windows is an alternative option if you are running Windows 10 Home Edition._
 
