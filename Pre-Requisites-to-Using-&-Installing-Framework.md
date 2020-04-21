@@ -51,7 +51,7 @@ However, the easiest way to get a TEST instance of REDCap is likely to spin up a
 
    [https://github.com/docker/toolbox/releases](https://github.com/docker/toolbox/releases)
 
-   Note: Many of the Windows Docker installations require CPU virtualization flags (such as Vtx) to be enabled.  This may necessitate changing BIOS configurations.
+   **Note:** Many of the Windows Docker installations require CPU virtualization flags (such as Vtx) to be enabled.  This may necessitate changing BIOS configurations.
 
 ***
 
