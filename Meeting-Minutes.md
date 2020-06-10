@@ -1,5 +1,7 @@
 ### Past Meetings
 
+- [06/10/2020](https://github.com/aldefouw/redcap_cypress/wiki/06-10-2020-Meeting)
+
 - [05/13/2020](https://github.com/aldefouw/redcap_cypress/wiki/05-13-2020-Meeting)
 
 - [04/08/2020](https://github.com/aldefouw/redcap_cypress/wiki/04-08-2020-Meeting)
