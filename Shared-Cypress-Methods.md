@@ -24,8 +24,12 @@ https://github.com/aldefouw/redcap_cypress/blob/master/cypress/support/commands.
 
 * **upload_data_dictionary** - provides an automated method to upload a data dictionary
 
+* **upload_file** - provides a means of uploading a file to REDCap
 
-***
+* **edit_field_by_label** - 
+
+* **select_checkbox_by_label** -
+
 
 ### **Core Shared Methods**
 
