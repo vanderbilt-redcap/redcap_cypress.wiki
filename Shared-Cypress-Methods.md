@@ -22,7 +22,7 @@ These are the methods that are helpful to all types of tests of REDCap.  (They a
 * **upload_data_dictionary** - provides an automated method to upload a data dictionary
 
 
-** Specific Shared Methods for Core **
+**Specific Shared Methods for Core**
 
 They live here:
 
