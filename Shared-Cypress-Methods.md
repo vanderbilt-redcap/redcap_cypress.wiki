@@ -1,6 +1,9 @@
-These are the custom methods that are added into the REDCap Cypress Test Framework and available to you via this repository.
+These are the shared methods added into the REDCap Cypress Test Framework and available to you via this repository.
 
 They'll assist you in testing REDCap.
+
+
+Some shared helper methods are generic and could be used on any kind of test.  Others are specific to the core tests that we're writing.
 
 
 ***
