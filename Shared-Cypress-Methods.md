@@ -2,6 +2,15 @@ These are the custom methods that are added into the REDCap Cypress Test Framewo
 
 They'll assist you in testing REDCap.
 
+
+**Generic Shared Methods**
+
+They live here:
+
+https://github.com/aldefouw/redcap_cypress/blob/master/cypress/support/commands.js
+
+These are the methods that are helpful to all types of tests of REDCap.  (They are not specific to tests of projects, plugins, hooks, modules, or core testing initiative.)  
+
 * **visit_version** - visit a REDCap page that requires a specific version number in the URL
 
 * **visit_base** - visit a REDCap page that does not require a specific version in the URL
@@ -11,3 +20,46 @@ They'll assist you in testing REDCap.
 * **mysql_db** - inject a custom SQL seed into the database
 
 * **upload_data_dictionary** - provides an automated method to upload a data dictionary
+
+
+** Specific Shared Methods for Core **
+
+They live here:
+
+https://github.com/aldefouw/redcap_cypress/blob/master/cypress/support/core/commands.js
+
+These are methods that are helpful to the core tests written for REDCap validation package.  They are methods that are specific to this type of testing.
+
+* **contains_cc_link**
+
+* **find_online_designer_field**
+
+* **compare_value_by_field_label**
+
+* **select_field_by_label**
+
+* **initial_save_field**
+
+* **save_field**
+
+* **add_field**
+
+* **add_users_to_project**
+
+* **add_users_to_data_access_group**
+
+* **check_column_sort_values**
+
+* **check_column_sort_classes**
+
+* **check_column_sort_titles**
+
+* **visible_projects_user_input_click_view**
+
+* **visible_projects_user_input**
+
+* **select_record**
+
+* **get_project_table_row_col**
+
+* **require_redcap_stats**  
