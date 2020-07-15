@@ -3,13 +3,16 @@ These are the custom methods that are added into the REDCap Cypress Test Framewo
 They'll assist you in testing REDCap.
 
 
-**Generic Shared Methods**
+***
 
-They live here:
 
-https://github.com/aldefouw/redcap_cypress/blob/master/cypress/support/commands.js
+### **Generic Shared Methods**
 
 These are the methods that are helpful to all types of tests of REDCap.  (They are not specific to tests of projects, plugins, hooks, modules, or core testing initiative.)  
+
+Location of methods:
+https://github.com/aldefouw/redcap_cypress/blob/master/cypress/support/commands.js
+
 
 * **visit_version** - visit a REDCap page that requires a specific version number in the URL
 
@@ -22,13 +25,15 @@ These are the methods that are helpful to all types of tests of REDCap.  (They a
 * **upload_data_dictionary** - provides an automated method to upload a data dictionary
 
 
-**Specific Shared Methods for Core**
+***
 
-They live here:
-
-https://github.com/aldefouw/redcap_cypress/blob/master/cypress/support/core/commands.js
+### **Core Shared Methods**
 
 These are methods that are helpful to the core tests written for REDCap validation package.  They are methods that are specific to this type of testing.
+
+
+Location of methods:
+https://github.com/aldefouw/redcap_cypress/blob/master/cypress/support/core/commands.js
 
 * **contains_cc_link**
 
