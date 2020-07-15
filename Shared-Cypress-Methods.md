@@ -1,10 +1,6 @@
-These are the shared methods added into the REDCap Cypress Test Framework and available to you via this repository.
+Shared methods are available in this repository to assist you in testing REDCap with Cypress.
 
-They'll assist you in testing REDCap.
-
-
-Some shared helper methods are generic and could be used on any kind of test.  Others are specific to the core tests that we're writing.
-
+Depending upon what a method does, it might be a GENERIC shared method (used for any type of test), or it might be specific to CORE and therefore a CORE SHARED METHOD.
 
 ***
 
