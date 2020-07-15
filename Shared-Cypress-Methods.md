@@ -13,7 +13,7 @@ Some shared helper methods are generic and could be used on any kind of test.  O
 
 These are the methods that are helpful to all types of tests of REDCap.  (They are not specific to tests of projects, plugins, hooks, modules, or core testing initiative.)  
 
-**Location of Methods**
+### **Location of Methods**
 https://github.com/aldefouw/redcap_cypress/blob/master/cypress/support/commands.js
 
 
