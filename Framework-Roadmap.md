@@ -8,7 +8,7 @@ The general priority is to keep the Core Tests on pace with Regulatory & Validat
 | Core Tests for 9.5.4 LTS                            | Future                   |                                                                     |     | ?            |                 |
 | Core Tests for 10.0.5 LTS                           | Future                   |                                                                    |     | ?            |                 |
 
-# Features/ Improvements
+# Features / Improvements
 
 As we move forward, there are additional features or improvements that we've identified as beneficial to the framework.  They'll be listed below.
 
