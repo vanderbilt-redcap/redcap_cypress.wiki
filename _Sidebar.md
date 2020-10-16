@@ -1,5 +1,6 @@
 ### REDCap Cypress Test Framework
 * [Home](https://github.com/aldefouw/redcap_cypress/wiki)
+* [Framework Roadmap](https://github.com/aldefouw/redcap_cypress/wiki/Framework-Roadmap)
 
 ### Quick-Start Guide
 * [Pre Requisites to Using & Installing Framework](https://github.com/aldefouw/redcap_cypress/wiki/Pre-Requisites-to-Using-&-Installing-Framework)
