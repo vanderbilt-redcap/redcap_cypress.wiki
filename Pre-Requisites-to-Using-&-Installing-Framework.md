@@ -160,7 +160,7 @@ However, since the stability of Docker container names can be low, we highly rec
 
 ## **MacOSX**
 
-MacOSX typically has Sed and MySQL CLI binaries available by default.  If not, you can use a package manager such a Homebrew to install them.
+MacOSX typically has MySQL CLI binaries available by default.  If not, you can use a package manager such a Homebrew to install them.
 
 ## **Windows**
 
