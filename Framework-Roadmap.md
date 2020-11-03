@@ -18,4 +18,4 @@ As we move forward, there are additional features or improvements that we've ide
 | Windows Compatibility Conversions for Shell Scripts | Completed              | Merged into master branch |     | QTR 4 2020   |                 |
 | Data Attribute Tag Support from REDCap              | Investigating - Had meeting with Rob Taylor.  Now have access to core REDCap to make changes.       We need to decide what a first pass at this would look like or possibly discuss more with Vanderbilt.          | https://github.com/aldefouw/redcap_cypress/wiki/10-14-2020-Meeting      
                                               |     | ?            |                 |
-| Versioning Practices | Investigating how to approach so that specific versions get specific tests
+| Versioning Practices | Investigating how to approach so that specific versions get specific tests|
