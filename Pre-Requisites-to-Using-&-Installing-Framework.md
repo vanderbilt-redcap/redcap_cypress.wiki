@@ -63,15 +63,6 @@ However, the easiest way to get a TEST instance of REDCap is likely to spin up a
 
 You will additionally need a Docker repository that contains a configuration file to setup and tear down your local TEST environment.  Please download one of the following.
 
-
-***
-
-**REDCap Docker Compose** by Andy Martin
-
-https://github.com/123andy/redcap-docker-compose
-
-Features automated, step-by-step installation process to install REDCap.
-
 ***
 
 **REDCap Docker** by Adam De Fouw
