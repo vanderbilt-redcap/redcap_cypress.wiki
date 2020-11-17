@@ -174,7 +174,7 @@ If it does not, please view the installation documentation here:
 https://chocolatey.org/docs/installation
 
 
-## **Installing MySQL and Sed using Chocolatey**
+## **Installing MySQL using Chocolatey**
 
 ```
 choco install mysql-cli
