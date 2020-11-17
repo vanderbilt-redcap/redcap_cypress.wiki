@@ -115,7 +115,7 @@ Although there are several ways to download NodeJS through various package manag
 
 ***
 
-## **4. Sed (Stream Editor) & MySQL CLI binaries installed on host machine**
+## **4. MySQL CLI binaries installed on host machine**
 
 Sed is used for Regular Expression matching against your database and is heavily involved in the database seeding process.  
 
