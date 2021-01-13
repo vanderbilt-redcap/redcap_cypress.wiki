@@ -1,6 +1,6 @@
 # Topics
 
-- [Seeding Strategy](#Seeding Strategy)
+- [#Seeding Strategy](Seeding Strategy)
 
 ### Seeding Strategy
 
