@@ -24,7 +24,7 @@ There are basically three different ways we can seed the database.
 |   | Advantages | Disadvantages |
 |---|-----|-----|
 |  DB State  |  Always in a known database state within an individual assertion.   |      |
-|  Flexibility |     | Tightly couples you to a specific database structure.  DB structure changes over time.  Could be maintenance issue.   |
+|  Flexibility |     | Tightly couples you to a specific database structure.  Database structure of REDCap inevitably changes over time.  Could be maintenance issue.   |
 |  Determinism |  High.  Ensure that things that happen upstream don't affect current assertion.   |     |
 
 ---
@@ -32,7 +32,7 @@ There are basically three different ways we can seed the database.
 **Before Specific Group of Assertions** (e.g. within before() block of **/integration/core/data/compare.js**)
 |   | Pro | Con |
 |---|-----|-----|
-| DB State  |     |     |
+| DB State  |  Usually in known database state within an individual assertion.  |  Could still have side affects happen upstream.   |
 | Flexibility |     |     |
 | Determinism |     |     |
 
