@@ -30,16 +30,16 @@ There are basically three different ways we can seed the database.
 ---
 
 **Before Specific Group of Assertions** (e.g. within before() block of **/integration/core/data/compare.js**)
-|   | Pro | Con |
+|   | Advantages | Disadvantages |
 |---|-----|-----|
 | DB State  |  Usually in known database state within an individual assertion.  |  Could still have side affects happen upstream.   |
 | Flexibility |     |     |
-| Determinism |     |     |
+| Determinism |  Medium.  Things that happen upstream typically shouldn't affect determinism if appropriate state changes happen at this level.   |  Something could be introduced upstream that would have impact.   |
 
 ---
 **Before Test Suite Begins** (before block of **/support/index.js**)
 
-|   | Pro | Con |
+|   | Advantages | Disadvantages |
 |---|-----|-----|
 | DB State  |     |     |
 | Flexibility |     |     |
