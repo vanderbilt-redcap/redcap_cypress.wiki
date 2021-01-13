@@ -21,11 +21,11 @@ There are basically three different ways we can seed the database.
 ---
 
 **Before Every Assertion** (e.g. before every single assertion - it() block - in **/integration/core/data/compare.js**)
-|   | Pro | Con |
+|   | Advantages | Disadvantages |
 |---|-----|-----|
-|  DB State  |     |     |
-|  Flexibility |     |     |
-|  Determinism |     |     |
+|  DB State  |  Always in a known DB state   |      |
+|  Flexibility |     | Tightly couples you to a specific database structure.  DB structure changes over time.  Could be maintenance issue.   |
+|  Determinism |  High.  Ensure that things that happen upstream don't affect current assertion.   |     |
 
 ---
 
