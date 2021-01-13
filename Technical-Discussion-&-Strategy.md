@@ -2,7 +2,7 @@
 
 - [Seeding Strategy](https://github.com/aldefouw/redcap_cypress/wiki/Technical-Discussion-&-Strategy#SeedingStrategy)
 
-### Seeding Strategy
+## Seeding Strategy
 
 We need to look at where we want to perform the setup and teardown of database seeds within the framework.  This will help to shape a standard for core testing and define how we will structure tests moving forward.
 
