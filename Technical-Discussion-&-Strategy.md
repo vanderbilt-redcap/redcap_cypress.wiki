@@ -24,7 +24,7 @@ There are basically three different ways we can seed the database.
 |               |                               Advantages                             | Disadvantages                                                                                                                                                                                                              |
 |:-----------------------:|:-------------------------------------------------------------------------:|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Known DB State          | Always in a known database state within an individual assertion.    | Tightly couples you to a specific database structure. Database structure of REDCap inevitably changes over time. Could be maintenance issue. Need to look at how Vanderbilt handles database migrations. |
-| Determinism             | Test seeds that happen upstream shouldn't affect current assertion. |                                                                                                                                                                                                |
+| Determinism / Test Confidence            | Test seeds that happen upstream shouldn't affect current assertion. |                                                                                                                                                                                                |
 | Programmer Effort Level |                                                                           | Effort level very high. Each assertion needs its own database set. 
 
 ---
@@ -33,7 +33,7 @@ There are basically three different ways we can seed the database.
 |   | Advantages | Disadvantages |
 |---|-----|-----|
 | Known DB State  |  Usually in known database state within an individual assertion.  |  Could still have side affects happen upstream that impact current tests.  Can be mitigated by using smart seeds in before() block.   |
-| Determinism |  Upstream seeds typically shouldn't affect determinism if appropriate state changes happen at this level.   |  Something could be introduced upstream down the road that could have impact.   |
+| Determinism / Test Confidence |  Upstream seeds typically shouldn't affect determinism if appropriate state changes happen at this level.   |  Something could be introduced upstream down the road that could have impact.   |
 | Programmer Effort Level |                                           Some effort required, but not as much as database seeding before every assertion.                     | |
 
 ---
@@ -41,9 +41,8 @@ There are basically three different ways we can seed the database.
 
 |   | Advantages | Disadvantages |
 |---|-----|-----|
-| DB State  |     |     |
-| Determinism  |     |     |
-
-
+| Known DB State  |    |     |
+| Determinism / Test Confidence |     |
+| Programmer Effort Level |                                  | |
 
 
