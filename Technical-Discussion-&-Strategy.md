@@ -28,7 +28,7 @@ There are basically three different ways we can seed the database.
 | Flexibility |     |     |
 |   |     |     |
 
-
+---
 **Before Test Suite Begins** (before block of **/support/index.js**)
 
 |   | Pro | Con |
