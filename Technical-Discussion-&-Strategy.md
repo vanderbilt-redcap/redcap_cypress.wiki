@@ -1,7 +1,7 @@
 # Overview
 Here's a place where our technical discussions can land in a semi-formalized manner.  
 
-We can look at the pro's and con's of different strategies so we can come to conclusions based upon well-considered analysis of different positions.
+We can look at the advantages and disadvantages of different strategies so we can come to conclusions based upon well-considered analysis of different positions.
 
 
 # Topics
@@ -33,7 +33,7 @@ There are basically three different ways we can seed the database.
 |   | Advantages | Disadvantages |
 |---|-----|-----|
 | DB State  |  Usually in known database state within an individual assertion.  |  Could still have side affects happen upstream.   |
-| Flexibility |     |     |
+| Flexibility |  Medium.     |     |
 | Determinism |  Medium.  Things that happen upstream typically shouldn't affect determinism if appropriate state changes happen at this level.   |  Something could be introduced upstream that would have impact.   |
 
 ---
