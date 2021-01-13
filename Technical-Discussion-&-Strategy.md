@@ -11,9 +11,7 @@ There are basically three different ways we can seed the database.
 3. Before Test Suite Begins
 
 
-Setup & Teardown of Database Seeds on ...
-
-Before Every Assertion (e.g. before every single assertion - it() block - in /integration/core/data/compare.js)
+**Before Every Assertion** (e.g. before every single assertion - it() block - in /integration/core/data/compare.js)
 |   | Pro | Con |
 |---|-----|-----|
 |   |     |     |
@@ -22,7 +20,7 @@ Before Every Assertion (e.g. before every single assertion - it() block - in /in
 
 
 
-Before Specific Group of Assertions (e.g. within before block of /integration/core/data/compare.js)
+**Before Specific Group of Assertions** (e.g. within before block of /integration/core/data/compare.js)
 |   | Pro | Con |
 |---|-----|-----|
 |   |     |     |
@@ -30,12 +28,14 @@ Before Specific Group of Assertions (e.g. within before block of /integration/co
 |   |     |     |
 
 
-Before Test Suite Begins (before block of /support/index.js)
+**Before Test Suite Begins** (before block of /support/index.js)
 
 |   | Pro | Con |
 |---|-----|-----|
 |   |     |     |
 |   |     |     |
 |   |     |     |
+
+
 
 
