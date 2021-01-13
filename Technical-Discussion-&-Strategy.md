@@ -25,7 +25,7 @@ There are basically three different ways we can seed the database.
 |---|-----|-----|
 |  Database State  |     |     |
 |  Flexibility |     |     |
-|   |     |     |
+|  Determinism |     |     |
 
 ---
 
@@ -34,7 +34,7 @@ There are basically three different ways we can seed the database.
 |---|-----|-----|
 | Database State  |     |     |
 | Flexibility |     |     |
-|   |     |     |
+| Determinism |     |     |
 
 ---
 **Before Test Suite Begins** (before block of **/support/index.js**)
@@ -43,7 +43,7 @@ There are basically three different ways we can seed the database.
 |---|-----|-----|
 | Database State  |     |     |
 | Flexibility |     |     |
-|   |     |     |
+| Determinism  |     |     |
 
 
 
