@@ -14,7 +14,7 @@ There are basically three different ways we can seed the database.
 **Before Every Assertion** (e.g. before every single assertion - it() block - in **/integration/core/data/compare.js**)
 |   | Pro | Con |
 |---|-----|-----|
-|   |     |     |
+|  Database State  |     |     |
 |   |     |     |
 |   |     |     |
 
@@ -23,7 +23,7 @@ There are basically three different ways we can seed the database.
 **Before Specific Group of Assertions** (e.g. within before() block of **/integration/core/data/compare.js**)
 |   | Pro | Con |
 |---|-----|-----|
-|   |     |     |
+| Database State  |     |     |
 |   |     |     |
 |   |     |     |
 
@@ -32,7 +32,7 @@ There are basically three different ways we can seed the database.
 
 |   | Pro | Con |
 |---|-----|-----|
-|   |     |     |
+| Database State  |     |     |
 |   |     |     |
 |   |     |     |
 
