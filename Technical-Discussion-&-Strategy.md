@@ -1,3 +1,9 @@
+# Overview
+Here's a place where our technical discussions can land in a semi-formalized manner.  
+
+We can look at the pro's and con's of different strategies so we can come to conclusions based upon well-considered analysis of different positions.
+
+
 # Topics
 
 - [Seeding Strategy](https://github.com/aldefouw/redcap_cypress/wiki/Technical-Discussion-&-Strategy#seeding-strategy)
