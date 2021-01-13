@@ -11,7 +11,7 @@ There are basically three different ways we can seed the database.
 3. Before Test Suite Begins
 
 
-**Before Every Assertion** (e.g. before every single assertion - it() block - in /integration/core/data/compare.js)
+**Before Every Assertion** (e.g. before every single assertion - it() block - in **/integration/core/data/compare.js**)
 |   | Pro | Con |
 |---|-----|-----|
 |   |     |     |
@@ -20,7 +20,7 @@ There are basically three different ways we can seed the database.
 
 
 
-**Before Specific Group of Assertions** (e.g. within before block of /integration/core/data/compare.js)
+**Before Specific Group of Assertions** (e.g. within before() block of **/integration/core/data/compare.js**)
 |   | Pro | Con |
 |---|-----|-----|
 |   |     |     |
@@ -28,7 +28,7 @@ There are basically three different ways we can seed the database.
 |   |     |     |
 
 
-**Before Test Suite Begins** (before block of /support/index.js)
+**Before Test Suite Begins** (before block of **/support/index.js**)
 
 |   | Pro | Con |
 |---|-----|-----|
