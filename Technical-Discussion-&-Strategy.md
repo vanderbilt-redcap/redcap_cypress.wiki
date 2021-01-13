@@ -23,15 +23,15 @@ There are basically three different ways we can seed the database.
 **Before Every Assertion** (e.g. before every single assertion - it() block - in **/integration/core/data/compare.js**)
 |   | Advantages | Disadvantages |
 |---|-----|-----|
-|  DB State  |  Always in a known database state within an individual assertion.   |  Tightly couples you to a specific database structure.  Database structure of REDCap inevitably changes over time.  Could be maintenance issue.  Need to look at how Vanderbilt handles database migrations.  |
-|  Determinism |  Test seeds that happen upstream shouldn't affect current assertion.   |     |
+|  Known DB State  |  High. Always in a known database state within an individual assertion.   |  Medium. Tightly couples you to a specific database structure.  Database structure of REDCap inevitably changes over time.  Could be maintenance issue.  Need to look at how Vanderbilt handles database migrations.  |
+|  Determinism |  High. Test seeds that happen upstream shouldn't affect current assertion.   |  None.   |
 
 ---
 
 **Before Specific Group of Assertions** (e.g. within before() block of **/integration/core/data/compare.js**)
 |   | Advantages | Disadvantages |
 |---|-----|-----|
-| DB State  |  Usually in known database state within an individual assertion.  |  Could still have side affects happen upstream.   |
+| Known DB State  |  Usually in known database state within an individual assertion.  |  Could still have side affects happen upstream.   |
 | Determinism |  Medium.  Things that happen upstream typically shouldn't affect determinism if appropriate state changes happen at this level.   |  Something could be introduced upstream that would have impact.   |
 
 ---
