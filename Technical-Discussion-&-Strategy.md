@@ -1,6 +1,6 @@
 # Topics
 
-- [Seeding Strategy](https://github.com/aldefouw/redcap_cypress/wiki/Technical-Discussion-&-Strategy#SeedingStrategy)
+- [Seeding Strategy](https://github.com/aldefouw/redcap_cypress/wiki/Technical-Discussion-&-Strategy#seeding-strategy)
 
 ## Seeding Strategy
 
