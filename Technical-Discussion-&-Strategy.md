@@ -15,7 +15,7 @@ There are basically three different ways we can seed the database.
 |   | Pro | Con |
 |---|-----|-----|
 |  Database State  |     |     |
-|   |     |     |
+|  Flexibility |     |     |
 |   |     |     |
 
 
@@ -24,7 +24,7 @@ There are basically three different ways we can seed the database.
 |   | Pro | Con |
 |---|-----|-----|
 | Database State  |     |     |
-|   |     |     |
+| Flexibility |     |     |
 |   |     |     |
 
 
@@ -33,7 +33,7 @@ There are basically three different ways we can seed the database.
 |   | Pro | Con |
 |---|-----|-----|
 | Database State  |     |     |
-|   |     |     |
+| Flexibility |     |     |
 |   |     |     |
 
 
