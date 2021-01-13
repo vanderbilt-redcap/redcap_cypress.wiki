@@ -41,8 +41,8 @@ There are basically three different ways we can seed the database.
 
 |   | Advantages | Disadvantages |
 |---|-----|-----|
-| Known DB State  |    |     |
-| Determinism |     |
-| Programmer Effort Level |                                  | |
+| Known DB State  |    |  Only in known database state during first test suite  |
+| Determinism |     |  Very difficult to know whether tests are passing because of what you're currently doing or because of what was done before in a different test. |
+| Programmer Effort Level |   Extremely low effort required.            | |
 
 
