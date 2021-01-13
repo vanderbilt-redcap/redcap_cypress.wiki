@@ -21,7 +21,7 @@ There are basically three different ways we can seed the database.
 ---
 
 **Before Every Assertion** (e.g. before every single assertion - it() block - in **/integration/core/data/compare.js**)
-|        Advantages       |                               Disadvantages                               | Con                                                                                                                                                                                                              |
+|               |                               Advantages                             | Disadvantages                                                                                                                                                                                                              |
 |:-----------------------:|:-------------------------------------------------------------------------:|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Known DB State          | High. Always in a known database state within an individual assertion.    | Medium. Tightly couples you to a specific database structure. Database structure of REDCap inevitably changes over time. Could be maintenance issue. Need to look at how Vanderbilt handles database migrations. |
 | Determinism             | High. Test seeds that happen upstream shouldn't affect current assertion. | None identified.                                                                                                                                                                                                 |
