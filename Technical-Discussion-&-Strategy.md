@@ -33,7 +33,7 @@ There are basically three different ways we can seed the database.
 |   | Advantages | Disadvantages |
 |---|-----|-----|
 | Known DB State  |  Usually in known database state within an individual assertion.  |  Could still have side affects happen upstream that impact current tests.  Can be mitigated by using smart seeds in before() block.   |
-| Determinism |  Upstream seeds typically shouldn't affect determinism if appropriate state changes happen at this level.   |  Something could be introduced upstream down the road that could have impact.   |
+| Determinism |  Upstream seeds typically shouldn't affect determinism if appropriate state changes happen at this level.   |  Something could be introduced upstream in the future that could have impact.   |
 | Programmer Effort Level |                                           Some effort required, but not as much as database seeding before every assertion.                     | |
 
 ---
