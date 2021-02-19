@@ -57,6 +57,7 @@ The question is this:
 
 
 **Thoughts:**
+
 We could do the easy thing and just look at whether the "ability exists" (in other words, whether the option is available in REDCap).  However, it would be more robust to look at the actual file that is exported.
 
 Thus, some ideas that were considered during the conference were the following:
