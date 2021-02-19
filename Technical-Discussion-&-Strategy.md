@@ -51,11 +51,15 @@ There are basically three different ways we can seed the database.
 
 During our meeting on 02/17/2021, we pondered what level we should be testing the file exports that come out of REDCap.  We know that there are tests that require us to look at whether files like CSV, SPSS, SAS, R, STAT, CDISC XML formats. 
 
-The question is how we want to test those file formats and at what level.
+The question is this:
 
-Some ideas that were considered during the conference were the following:
+At what level do we want to test file formats and the exported data into that file format?
 
-1) Looking for a non-zero length file
-2) Examining the file headers for a specific file
+We could do the easy thing and just look at whether the "ability exists" (in other words, whether the option is available in REDCap).  However, it would be more robust to look at the actual file that is exported.
 
-Tintin had mentioned that we should look at what the Manual Testing group does in terms of checking on the file format.
+Thus, some ideas that were considered during the conference were the following:
+
+1) **Looking for a non-zero length file**
+2) **Examining the file headers for a specific file**
+
+There was also the thought that we should look at what the Manual Testing group does in terms of checking on the file format.  
