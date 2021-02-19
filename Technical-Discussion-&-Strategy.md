@@ -7,6 +7,7 @@ We can look at the advantages and disadvantages of different strategies so we ca
 # Topics
 
 - [Seeding Strategy](https://github.com/aldefouw/redcap_cypress/wiki/Technical-Discussion-&-Strategy#seeding-strategy)
+- [Analysis of Export Files](https://github.com/aldefouw/redcap_cypress/wiki/Technical-Discussion-&-Strategy#analysis-of-export-files)
 
 ## Seeding Strategy
 
