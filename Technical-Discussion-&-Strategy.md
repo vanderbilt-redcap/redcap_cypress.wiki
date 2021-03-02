@@ -49,7 +49,7 @@ There are basically three different ways we can seed the database.
 
 ## Analysis of Export Files
 
-During our meeting on [02/17/2021](https://github.com/aldefouw/redcap_cypress/wiki/02-17-2021-Meeting), we pondered what level we should be testing the file exports that come out of REDCap.  We know that there are tests that require us to look at whether we cab export data to CSV, SPSS, SAS, R, STAT, CDISC XML formats, for instance. 
+During our meeting on [02/17/2021](https://github.com/aldefouw/redcap_cypress/wiki/02-17-2021-Meeting), we pondered what level we should be testing the file exports that come out of REDCap.  We know that there are tests that require us to look at whether we can export data to CSV, SPSS, SAS, R, STAT, CDISC XML formats, for instance. 
 
 The question is this:
 
