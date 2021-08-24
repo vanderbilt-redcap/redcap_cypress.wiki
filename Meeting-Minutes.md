@@ -1,6 +1,6 @@
 ### Past Meetings
 
-- 
+- [08/25/2021](https://github.com/aldefouw/redcap_cypress/wiki/08-25-2021-Meeting)
 
 - 07/14/2021 - Meeting cancelled due to lack of updates
 
