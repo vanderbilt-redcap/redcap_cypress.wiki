@@ -9,7 +9,7 @@
 
 **Given** a standard user logs into REDCap
 
-**And** **Project 1** has **0** records
+**And** **Project 1** has **0** Records
 
 **And** they visit the **Record Status Dashboard** for **Project ID 1**
 
@@ -23,7 +23,7 @@
 
 ** Given** a standard user logs into REDCap
 
-**And** **Project 1** has **10** records
+**And** **Project 1** has **10** Records
 
 **And** they visit the **Record Status Dashboard** for **Project ID 1**
 
