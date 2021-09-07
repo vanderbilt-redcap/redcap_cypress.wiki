@@ -25,6 +25,7 @@
 
 **Then** they should see “10 Records”
 
+--- 
 
 ### Survey Entry Tests
 
