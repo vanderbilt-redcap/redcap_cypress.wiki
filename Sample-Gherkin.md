@@ -34,12 +34,12 @@
 #### **Scenario:** A standard user enters data into the a public survey 
 
 
-** Given** a standard user logs into REDCap
+** Given** a **standard user** logs into REDCap
 
-**And** they visit the public survey URL for Project ID 12
+**And** they visit the public survey URL for **Project ID 9**
 
-**And** they enter "user1@yahoo.com" into the "Email" survey field
+**And** they enter "**user1@yahoo.com**" into the "Email" survey field
 
-**And** they click the "Submit" button
+**And** they click the "**Submit**" button
 
-**Then** they should see “Thank you for taking the survey."
+**Then** they should see “**Thank you for taking the survey.**"
