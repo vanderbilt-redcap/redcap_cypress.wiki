@@ -1,6 +1,4 @@
-## REDCap Testing Using Gherkin Syntax
-
----
+# REDCap Testing Using Gherkin Syntax
 
 ### Record Status Dashboard Tests
 
