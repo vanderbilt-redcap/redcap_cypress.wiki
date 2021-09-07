@@ -38,7 +38,7 @@
 
 **And** they visit the **public survey URL** for **Project ID 9**
 
-**And** they enter "**user1@yahoo.com**" into the "Email" survey field
+**And** they enter "**user1@yahoo.com**" into the "**Email**" survey field
 
 **And** they click the "**Submit**" button
 
