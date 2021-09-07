@@ -36,7 +36,7 @@
 
 ** Given** a **standard user** logs into REDCap
 
-**And** they visit the public survey URL for **Project ID 9**
+**And** they visit the **public survey URL** for **Project ID 9**
 
 **And** they enter "**user1@yahoo.com**" into the "Email" survey field
 
