@@ -9,6 +9,8 @@
 
 **Given** a standard user logs into REDCap
 
+**And** **Project 1** has **0** records
+
 **And** they visit the **Record Status Dashboard** for **Project ID 1**
 
 **Then** they should see “**No Records Exist**” 
@@ -20,6 +22,8 @@
 #### **Scenario:** A standard user logs in and expects to see records exist in Record Status Dashboard
 
 ** Given** a standard user logs into REDCap
+
+**And** **Project 1** has **10** records
 
 **And** they visit the **Record Status Dashboard** for **Project ID 1**
 
