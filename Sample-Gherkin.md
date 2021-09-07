@@ -23,7 +23,7 @@
 
 **And** they visit the **Record Status Dashboard** for Project ID 1
 
-**Then** they should see “10 Records”
+**Then** they should see “**10 Records**”
 
 --- 
 
