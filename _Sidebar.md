@@ -18,3 +18,4 @@
 ### Gherkin Specifications
 * [Merging Manual Validation into Automatic Tests](https://github.com/aldefouw/redcap_cypress/wiki/Merging-Manual-Validation-with-Automatic-Testing)
 * [Sample Gherkin Scenarios](https://github.com/aldefouw/redcap_cypress/wiki/Sample-Gherkin)
+* [Manual to Automatic Scenario Mapping](https://github.com/aldefouw/redcap_cypress/wiki/Sample-Gherkin)
