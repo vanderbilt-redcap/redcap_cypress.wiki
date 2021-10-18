@@ -16,4 +16,4 @@
 * [Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
 
 ### Gherkin Specifications
-* [Merging Manual Validation into Automatic Tests](https://github.com/aldefouw/redcap_cypress/wiki/Merging-Manual-Testing-with-Automatic-Testing)
+* [Merging Manual Validation into Automatic Tests](https://github.com/aldefouw/redcap_cypress/wiki/Merging-Manual-Validation-with-Automatic-Testing)
