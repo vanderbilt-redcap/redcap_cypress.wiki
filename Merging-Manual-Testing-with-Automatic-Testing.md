@@ -1,4 +1,6 @@
-### Comparison of Manual Validation Test Scripts vs. Gherkin Features 
+### Manual Validation Test Scripts vs. Gherkin Features 
+
+The table below will help you to understand how the existing manual script pieces correspond to what we need for Gherkin specifications within a REDCap Cypress test.
 
 |                              |                                                             Manual Tests                                                            |                                                                                                                                                            Automatic Tests                                                                                                                                                            |
 |------------------------------|:-----------------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
