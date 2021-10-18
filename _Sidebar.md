@@ -15,7 +15,7 @@
 ### Core Testing Initiative
 * [Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
 
-### Gherkin Specifications
+### Writing Tests in Gherkin
 * [Merging Manual Validation into Automatic Tests](https://github.com/aldefouw/redcap_cypress/wiki/Merging-Manual-Validation-with-Automatic-Testing)
 * [Manual to Automatic Scenario Mapping](https://github.com/aldefouw/redcap_cypress/wiki/Action-Steps)
 * [Sample Gherkin Scenarios](https://github.com/aldefouw/redcap_cypress/wiki/Sample-Gherkin)
