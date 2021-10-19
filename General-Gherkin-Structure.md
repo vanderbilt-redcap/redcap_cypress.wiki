@@ -2,7 +2,7 @@
 
 `Given .... < condition >`
 
-`When ... < some action >`
+`When ... < action >`
 
 `Then ... < assertion >`
 
