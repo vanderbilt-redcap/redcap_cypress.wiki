@@ -27,3 +27,14 @@ Thus, when you have multiple conditions, actions, or assertions in a row:
 `Then .... < assertion >`
 
 `And ... < additional assertion >`
+
+## Concrete Examples
+
+### Given 
+`Given I am an "admin" user who logs into REDCap`
+
+### When
+`When I visit "Control Center"`
+
+### Then 
+`Then I should see "Control Center"`
