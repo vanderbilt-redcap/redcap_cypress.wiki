@@ -38,5 +38,9 @@ Thus, when you have multiple conditions, actions, or assertions in a row:
 ### When
 `When I visit "Control Center"`
 
+`And I click the link labeled "My Projects"`
+
 ### Then 
 `Then I should see "Control Center"`
+
+`And I should see "My Projects"`
