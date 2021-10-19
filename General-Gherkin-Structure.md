@@ -47,7 +47,7 @@ Thus, when you have multiple conditions, actions, or assertions in a row:
 
 ## What is the difference?
 
-Behind the scenes, Given, When, Then, And - they're all the same!   
+_**Behind the scenes - Given, When, Then, And - they're all the same!   **_
 
 Thus, the tests will still work regardless of which Gherkin keyword we use.  Choosing the correct keyword is a matter of readability and convention.  
 
