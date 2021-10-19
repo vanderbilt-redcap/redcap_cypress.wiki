@@ -11,7 +11,7 @@
 
 **And** **Project 1** has **0** Records
 
-**And** they visit the **Record Status Dashboard** for **Project ID 1**
+**When** they visit the **Record Status Dashboard** for **Project ID 1**
 
 **Then** they should see “**No Records Exist**” 
 
@@ -25,7 +25,7 @@
 
 **And** **Project 1** has **10** Records
 
-**And** they visit the **Record Status Dashboard** for **Project ID 1**
+**When** they visit the **Record Status Dashboard** for **Project ID 1**
 
 **Then** they should see “**10 Records**”
 
@@ -44,6 +44,6 @@
 
 **And** they enter "**user1@yahoo.com**" into the "**Email**" survey field
 
-**And** they click the "**Submit**" button
+**When** they click the "**Submit**" button
 
 **Then** they should see “**Thank you for taking the survey.**"
