@@ -8,6 +8,8 @@
 
 `And ... < additional [assertions, actions, conditions] >`
 
+`But ... < additional [assertions, actions, conditions] >`
+
 
 ## Multiple Conditions, Actions, Assertions
 
