@@ -49,7 +49,7 @@ Thus, when you have multiple conditions, actions, or assertions in a row:
 
 ## What is the difference?
 
-_**Behind the scenes - Given, When, Then, And - they're all the same!**_
+_**Behind the scenes - Given, When, Then, And, But - they all work exactly the same!**_
 
 Thus, the tests will still work regardless of which Gherkin keyword we use.  
 
