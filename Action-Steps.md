@@ -4,8 +4,8 @@
 <table width="100%">
     <thead>
         <tr>
-            <th width="20%">Manual Action Step</th>
-            <th width="30%">Manual Expected Results</th>
+            <th width="25%">Manual Action Step</th>
+            <th width="25%">Manual Expected Results</th>
             <th width="50%">Automatic Scenario</th>
         </tr>
     </thead>
