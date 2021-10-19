@@ -1,7 +1,7 @@
-Given .... condition
+`Given .... < condition >`
 
-When ... condition
+`When ... < condition >`
 
-Then ... assertion
+`Then ... < condition >`
 
-And ... additional assertions
+`And ... < additional assertions >`
