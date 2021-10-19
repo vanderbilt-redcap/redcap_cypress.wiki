@@ -49,7 +49,9 @@ Thus, when you have multiple conditions, actions, or assertions in a row:
 
 _**Behind the scenes - Given, When, Then, And - they're all the same!**_
 
-Thus, the tests will still work regardless of which Gherkin keyword we use.  Choosing the correct keyword is a matter of readability and convention.  
+Thus, the tests will still work regardless of which Gherkin keyword we use.  
+
+Choosing the correct keyword is a matter of readability and convention.  
 
 ### Conclusion?  
 
