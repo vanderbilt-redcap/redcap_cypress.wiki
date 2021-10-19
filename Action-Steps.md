@@ -27,8 +27,85 @@ Other tabs may be visible dependent on optional system settings.</td>
 <tr>
 <td align="left" valign="top">Navigate to the Control Center</td><td align="top">The Control Center left sidebar contents include:
 
-<br><br><br>Control Center Home<br>Notifications & Reporting<br>To-Do List 2<br>Dashboard<br>System Statistics<br>Activity Log<br>Activity Graphs<br>Map of Users<br>Projects<br>Browse Projects<br>Edit a Project's Settings<br>Users<br>Browse Users<br>Add Users (Table-based Only)<br>User Whitelist<br>Email Users<br>API Tokens<br>Administrators & Acct Managers<br>Miscellaneous Modules<br>Custom Application Links<br>Publication Matching<br>Dynamic Data Pull (DDP)<br>Find Calculation Errors in Projects<br>Technical / Developer Tools<br>MySQL Dashboard<br>API Documentation<br>Plugin & Hook Documentation<br>System Configuration<br>Configuration Check<br>General Configuration<br>Security & Authentication<br>User Settings<br>File Upload Settings<br>Modules Configuration<br>Field Validation Types<br>Home Page Settings<br>Project Templates<br>Default Project Settings<br>Footer Settings (All Projects)<br>Cron Jobs
+- Control Center Home
 
+- Notifications & Reporting
+
+- To- Do List 2
+
+- Dashboard
+
+- System Statistics
+
+- Activity Log
+
+- Activity Graphs
+
+- Map of Users
+
+- Projects
+
+- Browse Projects
+
+- Edit a Project's Settings
+
+- Users
+
+- Browse Users
+
+- Add Users (Table- based Only)
+
+- User Whitelist
+
+- Email Users
+
+- API Tokens
+
+- Administrators & Acct Managers
+
+- Miscellaneous Modules
+
+- Custom Application Links
+
+- Publication Matching
+
+- Dynamic Data Pull (DDP)
+
+- Find Calculation Errors in Projects
+
+- Technical / Developer Tools
+
+- MySQL Dashboard
+
+- API Documentation
+
+- Plugin & Hook Documentation
+
+- System Configuration
+
+- Configuration Check
+
+- General Configuration
+
+- Security & Authentication
+
+- User Settings
+
+- File Upload Settings
+
+- Modules Configuration
+
+- Field Validation Types
+
+- Home Page Settings
+
+- Project Templates
+
+- Default Project Settings
+
+- Footer Settings (All Projects)
+
+- Cron Jobs
 </td>
 
 <td align="left" valign="top">
