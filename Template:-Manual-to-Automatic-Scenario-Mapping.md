@@ -30,6 +30,8 @@ Other tabs may be visible dependent on optional system settings.</td>
 
 **Given** I am an "admin" user who logs into REDCap 
 
+**When** I visit "/"
+
 **Then** I should see "My Projects"
 
 **And** I should see "New Project"
