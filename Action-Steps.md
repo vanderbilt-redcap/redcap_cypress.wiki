@@ -21,7 +21,20 @@ Help & FAQ
 Control Center
 
 Other tabs may be visible dependent on optional system settings.</td>
-            <td align="left" valign="top"> **Scenario:** Login as administrator<br><br>**Given** I am an "admin" user who logs into REDCap <br>**Then** I should see "My Projects"<br>**And** I should see "New Project"<br>**And** I should see "Help & FAQ"<br>**And** I should see "Control Center"</td>
+            <td align="left" valign="top"> 
+
+**Scenario:** Login as administrator
+
+**Given** I am an "admin" user who logs into REDCap 
+
+**Then** I should see "My Projects"
+
+**And** I should see "New Project"
+
+**And** I should see "Help & FAQ"
+
+**And** I should see "Control Center"
+</td>
         </tr>
 
 <tr>
