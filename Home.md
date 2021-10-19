@@ -36,3 +36,10 @@ Optional but recommended software that might aid in your testing endeavors.
 
 # Core Testing Initiative
 ## [Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
+
+--- 
+# Writing Tests in Gherkin
+* [Merging Manual Validation into Automatic Tests](https://github.com/aldefouw/redcap_cypress/wiki/Merging-Manual-Validation-with-Automatic-Testing)
+* [Template: Manual-to-Automatic-Scenario-Mapping](https://github.com/aldefouw/redcap_cypress/wiki/Template:-Manual-to-Automatic-Scenario-Mapping)
+* [Sample Gherkin Scenarios](https://github.com/aldefouw/redcap_cypress/wiki/Sample-Gherkin)
+* [General Gherkin Structure](https://github.com/aldefouw/redcap_cypress/wiki/General-Gherkin-Structure)
