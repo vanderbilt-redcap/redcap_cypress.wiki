@@ -12,13 +12,16 @@
     <tbody>
         <tr>
             <td align="left" valign="top">Login as administrator</td>
-            <td align="left" valign="top">The Home page is visible with tabs to:
+            <td align="left" valign="top">
 
+<br>
+The Home page is visible with tabs to:
+<br><br>
 
-My Projects
-New Project
-Help & FAQ
-Control Center
+- My Projects
+- New Project
+- Help & FAQ
+- Control Center
 
 Other tabs may be visible dependent on optional system settings.</td>
             <td align="left" valign="top"> 
