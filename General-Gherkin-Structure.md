@@ -53,7 +53,7 @@ _**Behind the scenes - Given, When, Then, And, But - they all work exactly the s
 
 Thus, the tests will still work regardless of which Gherkin keyword we use.  
 
-_**Choosing the correct keyword is a matter of readability and convention.  **_
+_**Choosing the correct keyword is a matter of readability and convention.**_
 
 ### Conclusion?  
 
