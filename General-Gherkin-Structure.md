@@ -1,4 +1,4 @@
-### Typical Scenario Structure in Terms of Gherkin Keywords
+## Typical Scenario Structure in Terms of Gherkin Keywords
 
 `Given .... < condition >`
 
@@ -6,5 +6,24 @@
 
 `Then ... < assertion >`
 
-`And ... < additional assertions >`
+`And ... < additional [assertions, actions, conditions] >`
 
+
+## Multiple Conditions, Actions, Assertions
+
+Thus, when you have multiple conditions, actions, or assertions in a row:
+
+### Given 
+`Given .... < condition >`
+
+`And ... < additional condition >`
+
+### When
+`When .... < action >`
+
+`And ... < additional action >`
+
+### Then 
+`Then .... < assertion >`
+
+`And ... < additional assertion >`
