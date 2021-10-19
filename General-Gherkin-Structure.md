@@ -44,3 +44,13 @@ Thus, when you have multiple conditions, actions, or assertions in a row:
 `Then I should see "Control Center"`
 
 `And I should see "My Projects"`
+
+## What is the difference?
+
+Behind the scenes, Given, When, Then, And - they're all the same!   
+
+Thus, the tests will still work regardless of which Gherkin keyword we use.  Choosing the correct keyword is a matter of readability and convention.  
+
+### Conclusion?  
+
+It's better to write a test and get some of the keyword convention structure incorrect than to not write a test.  We can clean these keywords up easily after the steps of a test are determined.  
