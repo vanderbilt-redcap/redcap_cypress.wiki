@@ -32,6 +32,7 @@ Thus, when you have multiple conditions, actions, or assertions in a row:
 
 ### Given 
 `Given I am an "admin" user who logs into REDCap`
+`And I visit "/"`
 
 ### When
 `When I visit "Control Center"`
