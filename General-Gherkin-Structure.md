@@ -53,8 +53,12 @@ _**Behind the scenes - Given, When, Then, And, But - they all work exactly the s
 
 Thus, the tests will still work regardless of which Gherkin keyword we use.  
 
-Choosing the correct keyword is a matter of readability and convention.  
+_**Choosing the correct keyword is a matter of readability and convention.  **_
 
 ### Conclusion?  
 
-It's better to write a test and get some of the keyword convention structure incorrect than to not write a test.  We can clean these keywords up easily after the steps of a test are determined.  
+It's better to write a test and get some of the keyword convention structure incorrect than to not write a test.  
+
+It's also often the case that these keywords need to change as a test evolves.
+
+We can clean these keywords up easily after the steps of a test are determined.  
