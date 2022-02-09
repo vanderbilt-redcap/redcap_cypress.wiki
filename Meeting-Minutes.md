@@ -1,4 +1,4 @@
-- [02/09/2022](https://github.com/aldefouw/redcap_cypress/wiki/01-09-2022-Meeting)
+- [02/09/2022](https://github.com/aldefouw/redcap_cypress/wiki/02-09-2022-Meeting)
 
 - [01/12/2022](https://github.com/aldefouw/redcap_cypress/wiki/01-12-2022-Meeting)
 
