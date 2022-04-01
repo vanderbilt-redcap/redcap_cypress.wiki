@@ -4,10 +4,10 @@ The general priority is to keep the Core Tests on pace with Regulatory & Validat
 
 | Feature                                             | Status                   | Issue, Project, Note, or Branch                                                                                          | PR  | Est. Release | Release Version |
 |-----------------------------------------------------|--------------------------|--------------------------------------------------------------------------------------------------------------------------|-----|--------------|-----------------|
-| Core Tests for 9.1.3 LTS                            | In Progress              | https://github.com/aldefouw/redcap_cypress/projects/1                                                                    | N/A | QTR 4 2021   |                 |
+| Core Tests for 9.1.3 LTS                            | Released              | https://github.com/aldefouw/redcap_cypress/projects/1                                                                    | N/A | QTR 4 2021   |                 |
 | Core Tests for 9.5.4 LTS                            | Future                   |                                                                     |     | ?            |                 |
 | Core Tests for 10.0.5 LTS                           | Future                   |                                                                    |     | ?            |                 |
-| Core Tests for 11.1.5 LTS                           | Future                   |                                                                    |     | ?            |                 |
+| Core Tests for 11.1.29 LTS                           | Future                   |                                                                    |     | ?            |                 |
 
 # Features / Improvements
 
