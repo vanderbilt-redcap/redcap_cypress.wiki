@@ -1,3 +1,5 @@
+- 08/10/2022 - Cancelled due to Adam De Fouw's paternity leave
+
 - [07/13/2022](https://github.com/aldefouw/redcap_cypress/wiki/07-13-2022-Meeting)
 
 - [06/08/2022](https://github.com/aldefouw/redcap_cypress/wiki/06-08-2022-Meeting)
