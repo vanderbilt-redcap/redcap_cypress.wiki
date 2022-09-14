@@ -7,7 +7,7 @@ The general priority is to keep the Core Tests on pace with Regulatory & Validat
 | Core Tests for 9.1.3 LTS                            | Released              | https://github.com/aldefouw/redcap_cypress/projects/1                                                                    | | Q4 2021   |    https://github.com/aldefouw/redcap_cypress/tree/v9.1.3             |
 | Core Tests for 9.5.4 LTS                            | Canceled                   |                                                                     |     | Canceled            |                 |
 | Core Tests for 10.0.5 LTS                           | Canceled                |                                                                    |     | Canceled            |                 |
-| Core Tests for 11.1.29 LTS                           | Future                   |    https://github.com/aldefouw/redcap_cypress/projects/4  https://github.com/aldefouw/redcap_cypress/tree/v11.1.29   |       |    Q4 2022        |                 |
+| Core Tests for 11.1.5 LTS                           | Future                   |    https://github.com/aldefouw/redcap_cypress/projects/4  https://github.com/aldefouw/redcap_cypress/tree/v11.1.5   |       |    Q4 2022        |                 |
 
 # Features / Improvements
 
