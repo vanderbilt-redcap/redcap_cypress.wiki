@@ -2,9 +2,6 @@ This document is a work-in-progress, and we are open to suggestions.
 
 If you have suggestions about how to improve this documentation, please contact aldefouw@medicine.wisc.edu or open a [pull request](https://github.com/aldefouw/redcap_cypress/pulls).
 
-# Framework Roadmap
-### [View Roadmap](https://github.com/aldefouw/redcap_cypress/wiki/Framework-Roadmap)
-
 ---
 # Quick-Start Guide
 
@@ -20,6 +17,10 @@ How to install the Cypress framework on your local machine.
 
 How to run the REDCap Cypress Test Suite.
 
+---
+
+# Framework Roadmap
+### [View Roadmap](https://github.com/aldefouw/redcap_cypress/wiki/Framework-Roadmap)
 ---
 
 # Additional Learning
