@@ -146,7 +146,7 @@ MacOSX typically has MySQL CLI binaries available by default.  If not, you can u
 
 ## **Windows**
 
-For Windows Machines, it's recommended that you use the **Chocolatey** package manager to download and install **MySQL CLI**.
+For Windows Machines, you can use the Docker MySQL CLI using the example command path listed above `docker exec -i db_container_name mysql`.  If you'd prefer to use a native version of the CLI, it's recommended that you use the **Chocolatey** package manager to download and install **MySQL CLI**.
 
 Please note that these binaries also need to be available in your OS environment $PATH.
 
