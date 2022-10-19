@@ -55,7 +55,7 @@ You will additionally need a Docker repository that contains a configuration fil
 
 ***
 
-**REDCap Docker** by Adam De Fouw
+**REDCap Docker**
 
 https://github.com/aldefouw/redcap_docker
 
