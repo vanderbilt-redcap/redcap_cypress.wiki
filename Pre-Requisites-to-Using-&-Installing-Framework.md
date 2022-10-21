@@ -126,7 +126,7 @@ For example, assume your MySQL CLI path provided is the following:
 ```
   "mysql": {
     "host": "db",
-    "path": "docker exec -i db_container_name mysql",
+    "path": "docker exec -i $(docker ps -f 'name=app' --format "{{.Names}}") mysql",
     "port": "3400",
     "db_name": "redcap",
     "db_user": "root",
