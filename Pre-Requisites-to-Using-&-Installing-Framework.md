@@ -119,7 +119,7 @@ If you have a non-standard path for MySQL (or MySQL CLI isn't part of your syste
 { "mysql" : { path: "path/to/alternative/mysql/cli/here" } }
 ```
 
-You can also use your Docker container's MySQL CLI, if it exists.  Be aware, however, that the names of your containers can change when you run your containers through a docker-compose command.
+You can also use your Docker container's MySQL CLI.  The example assumes you are using the redcap_docker - https://github.com/aldefouw/redcap_docker - repository.  
 
 For example, assume your MySQL CLI path provided is the following:
 
