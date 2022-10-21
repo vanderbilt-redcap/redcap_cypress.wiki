@@ -127,16 +127,12 @@ For example, assume your MySQL CLI path provided is the following:
   "mysql": {
     "host": "db",
     "path": "docker exec -i $(docker ps -f 'name=app' --format "{{.Names}}") mysql",
-    "port": "3400",
+    "port": "3306",
     "db_name": "redcap",
     "db_user": "root",
     "db_pass": "root"
   }
 ```
-
-If you use the redcap_docker container provided above, you can probably use "docker exec -it redcap-docker_db_1 mysql" for the path.
-
-**NOTE: If your container name ever changes, the framework will be unable to execute MySQL CLI commands and your tests will fail because seeds were not injected**.  You can change the path to reflect the new container name.
 
 Since the stability of Docker container names can be low, we highly recommend simply installing MySQL CLI on your host machine instead so that you can simply point to the MySQL path and be done with it.
 
