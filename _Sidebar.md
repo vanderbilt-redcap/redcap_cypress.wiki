@@ -4,7 +4,7 @@
 * [Step Definition Documentation](https://aldefouw.github.io/redcap_cypress/)
 * [Technical Discussions & Strategy](https://github.com/aldefouw/redcap_cypress/wiki/Technical-Discussion-&-Strategy)
 
-### Quick-Start Guide
+### Getting Started
 * [Pre Requisites to Using & Installing Framework](https://github.com/aldefouw/redcap_cypress/wiki/Pre-Requisites-to-Using-&-Installing-Framework)
 * [Installing the Cypress Framework](https://github.com/aldefouw/redcap_cypress/wiki/Installing-the-Cypress-Framework)
 * [Run the REDCap Cypress Test Suite](https://github.com/aldefouw/redcap_cypress/wiki/Run-the-REDCap-Cypress-Test-Suite)
