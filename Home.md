@@ -25,10 +25,6 @@ How to run the REDCap Cypress Test Suite.
 
 # Additional Learning
 
-## [Shared Cypress Methods](https://github.com/aldefouw/redcap_cypress/wiki/Shared-Cypress-Methods)
-
-Learn about the custom Cypress methods available that will aid you in testing REDCap.
-
 ## [Optional / Recommended Software](https://github.com/aldefouw/redcap_cypress/wiki/Optional-Recommended-Software) 
 
 Optional but recommended software that might aid in your testing endeavors.
