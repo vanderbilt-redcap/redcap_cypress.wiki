@@ -11,7 +11,6 @@
 
 ### Additional Learning
 * [Optional Recommended Software](https://github.com/aldefouw/redcap_cypress/wiki/Optional-Recommended-Software)
-* [Shared Cypress Methods](https://github.com/aldefouw/redcap_cypress/wiki/Shared-Cypress-Methods)
 
 ### Core Testing Initiative
 * [Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
