@@ -5,6 +5,7 @@
 * [Technical Discussions & Strategy](https://github.com/aldefouw/redcap_cypress/wiki/Technical-Discussion-&-Strategy)
 
 ### Getting Started
+* [INSTALLATION GUIDE (NEWEST)[https://github.com/aldefouw/redcap_cypress/wiki/Installation-Notes]
 * [Pre Requisites to Using & Installing Framework](https://github.com/aldefouw/redcap_cypress/wiki/Pre-Requisites-to-Using-&-Installing-Framework)
 * [Installing the Cypress Framework](https://github.com/aldefouw/redcap_cypress/wiki/Installing-the-Cypress-Framework)
 * [Run the REDCap Cypress Test Suite](https://github.com/aldefouw/redcap_cypress/wiki/Run-the-REDCap-Cypress-Test-Suite)
