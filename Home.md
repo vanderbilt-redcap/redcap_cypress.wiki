@@ -5,7 +5,10 @@ If you have suggestions about how to improve this documentation, please contact 
 ---
 # Getting Started
 
-## [INSTALLATION NOTES (NEWEST](https://github.com/aldefouw/redcap_cypress/wiki/Installation-Notes)
+## [INSTALLATION NOTES (NEWEST)](https://github.com/aldefouw/redcap_cypress/wiki/Installation-Notes)
+
+
+---
 
 ## [Pre-Requisites to Using & Installing Framework](https://github.com/aldefouw/redcap_cypress/wiki/Pre-Requisites-to-Using-&-Installing-Framework)
 
