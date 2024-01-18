@@ -3,6 +3,7 @@
 * [Framework Roadmap](https://github.com/aldefouw/redcap_cypress/wiki/Framework-Roadmap)
 * [Step Definition Documentation](https://aldefouw.github.io/redcap_cypress/)
 * [Technical Discussions & Strategy](https://github.com/aldefouw/redcap_cypress/wiki/Technical-Discussion-&-Strategy)
+* [RSVC Automated Features](https://github.com/aldefouw/redcap_cypress/wiki/RSVC-Automated-Features)
 
 ### Getting Started
 * [INSTALLATION GUIDE (NEWEST)](https://github.com/aldefouw/redcap_cypress/wiki/Installation-Notes)
