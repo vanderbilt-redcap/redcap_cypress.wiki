@@ -3,7 +3,8 @@ Step-by-step GitHub release plan for the RSVC Automated Features:
 **Release Plan for RSVC Manual Release**
 
 **1. Merge Changes to Main:**
-   Open GitHub Desktop and ensure you are on the correct branch (e.g., 13.1.37).
+   
+Open GitHub Desktop and ensure you are on the correct branch (e.g., 13.1.37).
    Go to the main branch and create a new pull request.
    Compare changes across branches (main to 13.1.37).
    Create the pull request, ensuring it can be merged automatically.
@@ -24,10 +25,12 @@ Step-by-step GitHub release plan for the RSVC Automated Features:
    Repeat the above steps for subsequent releases (e.g., 13.7.15-A).
 
 **6. Consideration for Future Releases:**
-   Discuss and decide on a consistent versioning and tagging strategy.
+   
+Discuss and decide on a consistent versioning and tagging strategy.
    Document release procedures and FAQs for the team's reference.
    Explore the use of explicit tags to differentiate between A, B, and C releases.
-   Notes:
+   
+Notes:
    Be cautious with branch naming to avoid conflicts with tags.
    If there are major changes involving file renames, consider waiting until the entire version is complete before merging into main.
    For explicit tags (e.g., A, B, C), use a consistent and clear naming convention.
