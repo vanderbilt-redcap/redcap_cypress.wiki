@@ -17,6 +17,9 @@ As we move forward, there are additional features or improvements that we've ide
 |-----------------------------------------------------|--------------------------|--------------------------------------------------------------------------------------------------------------------------|-----|--------------|-----------------|
 | Data Seed Improvements                              | Completed | Merged into master branch |     | QTR 4 2020   |                 |
 | Windows Compatibility Conversions for Shell Scripts | Completed              | Merged into master branch |     | QTR 4 2020   |                 |
-| Data Attribute Tag Support from REDCap              | Investigating - Had meeting with Rob Taylor.  Now have access to core REDCap to make changes.       We need to decide what a first pass at this would look like or possibly discuss more with Vanderbilt.          | https://github.com/aldefouw/redcap_cypress/wiki/10-14-2020-Meeting |     | ?            |                 |
+| Data Attribute Tag Support from REDCap              | 
+
+Update: No longer a priority.  Steps can target a specific parent element so we can get around most of this.
+Investigating - Had meeting with Rob Taylor.  Now have access to core REDCap to make changes.       We need to decide what a first pass at this would look like or possibly discuss more with Vanderbilt.          | https://github.com/aldefouw/redcap_cypress/wiki/10-14-2020-Meeting |     | ?            |                 |
 | Versioning Practices | Investigating how to approach so that specific versions get specific tests|
 | Gherkin | Completed | https://github.com/aldefouw/redcap_cypress/wiki/Sample-Gherkin
