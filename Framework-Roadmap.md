@@ -2,12 +2,12 @@
 
 The general priority is to keep the Core Tests on pace with Regulatory & Validation Committee.
 
-| Feature                                             | Status                   | Issue, Project, Note, or Branch                                                                                          | PR  | Est. Release | Release Version |
+| Core Feature Tests                                            | Status                   | Issue, Project, Note, or Branch                                                                                          | PR  | Est. Release | Release Version |
 |-----------------------------------------------------|--------------------------|--------------------------------------------------------------------------------------------------------------------------|-----|--------------|-----------------|
-| Core Tests for 9.1.3 LTS                            | Released              | https://github.com/aldefouw/redcap_cypress/projects/1                                                                    | | Q4 2021   |    https://github.com/aldefouw/redcap_cypress/tree/v9.1.3             |
-| Core Tests for 11.1.5 LTS                           | Canceled                   |    https://github.com/aldefouw/redcap_cypress/projects/4  https://github.com/aldefouw/redcap_cypress/tree/v11.1.5   |       |    Q4 2022        |                 |
-|Core Tests for 13.1.37 LTS | Pending |https://github.com/users/aldefouw/projects/3|  | Q2 2024|
-|Core Tests for 14.0.6 LTS | Future | |  |  |
+| 9.1.3 LTS                            | Released              | https://github.com/aldefouw/redcap_cypress/projects/1                                                                    | | Q4 2021   |    https://github.com/aldefouw/redcap_cypress/tree/v9.1.3             |
+| 11.1.5 LTS                           | Canceled                   |    https://github.com/aldefouw/redcap_cypress/projects/4  https://github.com/aldefouw/redcap_cypress/tree/v11.1.5   |       |    Q4 2022        |                 |
+| 13.1.37 LTS | Pending |https://github.com/users/aldefouw/projects/3|  | Q2 2024|
+| 14.0.6 LTS | Future | |  |  |
 
 # Features / Improvements
 
