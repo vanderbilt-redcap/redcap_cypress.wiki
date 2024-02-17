@@ -2,12 +2,13 @@
 
 The general priority is to keep the Core Tests on pace with Regulatory & Validation Committee.
 
-| Core Feature Tests                                            | Status                   | Issue, Project, Note, or Branch                                                                                            | Est. Release | Release Version |
-|-----------------------------------------------------|--------------------------|--------------------------------------------------------------------------------------------------------------------------|-----|--------------|-----------------|
-| 9.1.3 LTS                            | Released              | https://github.com/aldefouw/redcap_cypress/projects/1                                                                     | Q4 2021   |    https://github.com/aldefouw/redcap_cypress/tree/v9.1.3             |
-| 11.1.5 LTS                           | Canceled                   |    https://github.com/aldefouw/redcap_cypress/projects/4  https://github.com/aldefouw/redcap_cypress/tree/v11.1.5   |           Q4 2022        |                 |
-| 13.1.37 LTS | Pending |https://github.com/users/aldefouw/projects/3|   Q2 2024|
-| 14.0.6 LTS | Future | |   |
+| Core Feature Tests | Status          | Issue, Project, Note, or Branch                                                                                | Est. Release | Release Version                                        |
+|--------------------|-----------------|----------------------------------------------------------------------------------------------------------------|--------------|--------------------------------------------------------|
+| 9.1.3 LTS          | Released        | https://github.com/aldefouw/redcap_cypress/projects/1                                                          | Q4 2021      | https://github.com/aldefouw/redcap_cypress/tree/v9.1.3 |            
+| 11.1.5 LTS         | Canceled        | https://github.com/aldefouw/redcap_cypress/projects/4  https://github.com/aldefouw/redcap_cypress/tree/v11.1.5 | Q4 2022      |                                                        |             
+| 13.1.37 LTS        | Pending         | https://github.com/users/aldefouw/projects/3                                                                   | Q2 2024      |                                                        |              
+| 14.0.6 LTS         | Future          |                                                                                                                |              |                                                        |     
+
 
 # Features / Improvements
 
