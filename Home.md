@@ -5,18 +5,7 @@ If you have suggestions about how to improve this documentation, please contact 
 ---
 # Getting Started
 
-## [INSTALLATION NOTES (NEWEST)](https://github.com/aldefouw/redcap_cypress/wiki/Installation-Notes)
 
-
----
-
-## [Pre-Requisites to Using & Installing Framework](https://github.com/aldefouw/redcap_cypress/wiki/Pre-Requisites-to-Using-&-Installing-Framework)
-
-Start here if you've never installed the REDCap Cypress Test Framework before.
-
-## [Installing the Cypress Framework](https://github.com/aldefouw/redcap_cypress/wiki/Installing-the-Cypress-Framework)
-
-How to install the Cypress framework on your local machine.
 
 ## [Run the REDCap Cypress Test Suite](https://github.com/aldefouw/redcap_cypress/wiki/Run-the-REDCap-Cypress-Test-Suite)
 
