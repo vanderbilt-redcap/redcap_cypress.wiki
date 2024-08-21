@@ -19,5 +19,5 @@ As we move forward, there are additional features or improvements that we've ide
 | Data Seed Improvements                              | Completed | Merged into master branch |     | QTR 4 2020   |                 |
 | Windows Compatibility Conversions for Shell Scripts | Completed              | Merged into master branch |     | QTR 4 2020   |                 |
 | Data Attribute Tag Support from REDCap              | Update: No longer a priority.  Steps can target a specific parent element so we can get around most of this.  Past: Had meeting with Rob Taylor.| https://github.com/aldefouw/redcap_cypress/wiki/10-14-2020-Meeting |     | ?            |                 |
-| Versioning Practices | Update: Releasing tags on main/master branch for each release. Past: Investigating how to approach so that specific versions get specific tests|
+| Versioning Practices | Update: Releasing tags on main/master branch for each release. Past: Investigating how to approach so that specific versions get specific tests| The separation of Cypress from the RCTF package means that this problem is solved. (https://github.com/aldefouw/rctf)
 | Gherkin | Completed | https://github.com/aldefouw/redcap_cypress/wiki/Sample-Gherkin
