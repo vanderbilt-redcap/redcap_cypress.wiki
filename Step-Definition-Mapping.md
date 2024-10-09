@@ -1,4 +1,4 @@
-
+## Step Definitions Overview
 
 | **Type**                        | Actions Available         | Assertions Available | Step Inputs Requested                                                        |
 |---------------------------------|---------------------------|----------------------|------------------------------------------------------------------------------|
@@ -28,3 +28,5 @@
 |                                 |                           |                      |                                                                              |
 | **input field**                 | enter                     | verify               | {string} for input field label - or placeholder; {string} for text   entered |
 |                                 | clear field and enter     |                      |                                                                              |
+
+
