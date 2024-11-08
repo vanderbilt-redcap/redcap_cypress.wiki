@@ -28,7 +28,7 @@ They key settings for picking up **Step Definitions**:
        ],
 ```
 
-Overall, `settings.json`
+Overall, here is a recommended `settings.json`
 
 ```
 {
