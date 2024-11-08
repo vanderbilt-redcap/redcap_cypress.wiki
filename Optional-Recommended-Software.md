@@ -32,71 +32,22 @@ Overall, here is a recommended `settings.json`
 
 ```
 {
-    "editor.renderWhitespace": "all",
-    "editor.experimentalWhitespaceRendering": "font",
-    "workbench.colorTheme": "Visual Studio Light",
-    "window.zoomLevel": 1,
-    "workbench.iconTheme": "material-icon-theme",
-    "terminal.integrated.fontFamily": "Monospace",
-    "editor.fontFamily": "Helvetica, Arial",
-    "editor.fontSize": 14,
-    "editor.fontWeight": "normal",
-    "editor.tokenColorCustomizations": {
-        "textMateRules": [
-          {
-            "scope": ["string.quoted.double.json.comments"],
-            "settings": {
-              "foreground": "#000"
-            }
-          },
-          {
-            "scope": ["keyword.language.gherkin.feature"],
-            "settings": {
-              "foreground": "#4949a5",
-              "fontStyle": "bold"
-            }
-          },
-          { 
-            "scope": ["comment.line.number-sign"],
-            "settings": {
-            "foreground": "#666" // Light gray color
-            }
-          },
-          {
-            "scope": ["string.quoted.double"],
-            "settings": {
-              "foreground": "#302cb5",
-              "fontStyle": "bold"
-            }
-          },
-          {
-            "scope": ["string.language.gherkin.scenario.title.title", "string.language.gherkin.feature.title"],
-            "settings": {
-              "foreground": "#3c3c3c",
-              "fontStyle": "bold"
-            }
-          }
-          // Add more customizations for other scopes if needed
-        ]
-      },
-      "workbench.colorCustomizations": {
-        "activityBar.background": "#aaa",
-        "sideBar.background": "#fbfbfb",
-        "editorError.foreground":   "#ff000088",
-        "editorWarning.foreground": "#ff000088",
-        "editorWarning.background": "#f6ebbc",
-        "editorInfo.foreground":    "#ff000088",
-      },
-      "workbench.editor.enablePreview": false,
-      "git.ignoreLegacyWarning": true,
-      "cucumber.features": [       
-        "redcap_cypress/redcap_rsvc/Feature Tests/**/*.feature",
-        "redcap_cypress/cypress/features/*.feature"
-      ],
-      "cucumber.glue": [
-        "redcap_cypress/node_modules/rctf/step_definitions/*.js",
-        "redcap_cypress/node_modules/rctf/step_definitions/support/*.js",
-      ]
+  "workbench.colorCustomizations": {
+    // "activityBar.background": "#aaa",
+    // "sideBar.background": "#fbfbfb",
+    // "editorError.foreground":   "#ff000088",
+    // "editorWarning.foreground": "#ff000088",
+    // "editorWarning.background": "#fff",
+    // "editorInfo.foreground":    "#ff000088",
+  },  
+  "cucumber.features": [       
+      "redcap_cypress/redcap_rsvc/Feature Tests/**/*.feature",
+      "redcap_cypress/cypress/features/*.feature"
+    ],
+    "cucumber.glue": [
+      "redcap_cypress/node_modules/rctf/step_definitions/*.js",
+      "redcap_cypress/node_modules/rctf/step_definitions/support/*.js",
+    ]
 }
 ```
 
