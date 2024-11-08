@@ -37,6 +37,7 @@ Overall, here is a recommended `settings.json`
     "workbench.colorTheme": "Visual Studio Light",
     "window.zoomLevel": 1,
     "workbench.iconTheme": "material-icon-theme",
+    "terminal.integrated.fontFamily": "Monospace",
     "editor.fontFamily": "Helvetica, Arial",
     "editor.fontSize": 14,
     "editor.fontWeight": "normal",
