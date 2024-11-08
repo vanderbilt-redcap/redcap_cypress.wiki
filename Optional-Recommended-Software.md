@@ -12,7 +12,7 @@ Cucumber:
 
 ![Screen Shot 2024-11-08 at 11 08 04 AM](https://github.com/user-attachments/assets/721f8350-8cf5-49f9-8217-647b684ed5ee)
 
-Assuming starting point of `redcap_cypress_docker` folder:
+**Prerequisite:** Assuming starting point of `redcap_cypress_docker` folder:
 
 ![Screen Shot 2024-11-08 at 10 46 18 AM](https://github.com/user-attachments/assets/dd49141d-a27e-4327-a023-fc18467d033a)
 
