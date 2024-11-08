@@ -95,9 +95,6 @@ Overall, here is a recommended `settings.json`
       "cucumber.glue": [
         "redcap_cypress/node_modules/rctf/step_definitions/*.js",
         "redcap_cypress/node_modules/rctf/step_definitions/support/*.js",
-      ],
-      "cucumber.parameterTypes": [
-
       ]
 }
 ```
