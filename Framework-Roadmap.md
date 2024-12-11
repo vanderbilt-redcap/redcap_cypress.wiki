@@ -8,9 +8,7 @@ The general priority is to keep the Core Tests on pace with Regulatory & Validat
 | 11.1.5 LTS         | Canceled        | https://github.com/aldefouw/redcap_cypress/projects/4  https://github.com/aldefouw/redcap_cypress/tree/v11.1.5 | Q4 2022      |  N/A                                                      |             
 | 13.1.37 LTS        | Released         | https://github.com/users/aldefouw/projects/3                                                                   | Q2 2024      | https://github.com/aldefouw/redcap_cypress/tree/v13.1.37                                                       |              
 | 13.7.15 LTS         | Released          |                                                                                                                |     Q2 20224         |      https://github.com/aldefouw/redcap_cypress/tree/v13.7.15                                                  |     
- |15.x.x| In Development | | |
-
---
+ |15.x.x LTS | In Development | | |
 
 
 <br class="Apple-interchange-newline">
@@ -21,6 +19,7 @@ As we move forward, there are additional features or improvements that we've ide
 
 | Feature                                             | Status                   | Issue, Project, Note, or Branch                                                                                          | PR  | Est. Release | Release Version |
 |-----------------------------------------------------|--------------------------|--------------------------------------------------------------------------------------------------------------------------|-----|--------------|-----------------|
+| Browser Compatibility  - support for testing multiple browsers                           | Future |   |  ?   |    |                 |
 | Data Seed Improvements                              | Completed | Merged into master branch |     | QTR 4 2020   |                 |
 | Windows Compatibility Conversions for Shell Scripts | Completed              | Merged into master branch |     | QTR 4 2020   |                 |
 | Data Attribute Tag Support from REDCap              | Update: No longer a priority.  Steps can target a specific parent element so we can get around most of this.  Past: Had meeting with Rob Taylor.| https://github.com/aldefouw/redcap_cypress/wiki/10-14-2020-Meeting |     | ?            |                 |
