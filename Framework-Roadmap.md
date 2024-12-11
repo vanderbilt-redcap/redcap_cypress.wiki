@@ -5,10 +5,15 @@ The general priority is to keep the Core Tests on pace with Regulatory & Validat
 | Core Feature Tests | Status          | Issue, Project, Note, or Branch                                                                                | Est. Release | Release Version                                        |
 |--------------------|-----------------|----------------------------------------------------------------------------------------------------------------|--------------|--------------------------------------------------------|
 | 9.1.3 LTS          | Released        | https://github.com/aldefouw/redcap_cypress/projects/1                                                          | Q4 2021      | https://github.com/aldefouw/redcap_cypress/tree/v9.1.3 |            
-| 11.1.5 LTS         | Canceled        | https://github.com/aldefouw/redcap_cypress/projects/4  https://github.com/aldefouw/redcap_cypress/tree/v11.1.5 | Q4 2022      |                                                        |             
-| 13.1.37 LTS        | Released         | https://github.com/users/aldefouw/projects/3                                                                   | Q2 2024      |                                                        |              
-| 13.7.15 LTS         | Released          |                                                                                                                |              |                                                        |     
+| 11.1.5 LTS         | Canceled        | https://github.com/aldefouw/redcap_cypress/projects/4  https://github.com/aldefouw/redcap_cypress/tree/v11.1.5 | Q4 2022      |  N/A                                                      |             
+| 13.1.37 LTS        | Released         | https://github.com/users/aldefouw/projects/3                                                                   | Q2 2024      | https://github.com/aldefouw/redcap_cypress/tree/v13.1.37                                                       |              
+| 13.7.15 LTS         | Released          |                                                                                                                |     Q2 20224         |      https://github.com/aldefouw/redcap_cypress/tree/v13.7.15                                                  |     
+ |15.x.x| In Development | | |
 
+--
+
+
+<br class="Apple-interchange-newline">
 
 # Features / Improvements
 
