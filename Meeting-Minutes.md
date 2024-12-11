@@ -1,3 +1,5 @@
+- [12/11/2024](https://github.com/aldefouw/redcap_cypress/wiki/12-11-2024-Meeting)
+
 - [11/13/2024](https://github.com/aldefouw/redcap_cypress/wiki/11-13-2024-Meeting)
 
 - [10/09/2024](https://github.com/aldefouw/redcap_cypress/wiki/10-09-2024-Meeting)
