@@ -19,7 +19,7 @@ As we move forward, there are additional features or improvements that we've ide
 
 | Feature                                             | Status                   | Issue, Project, Note, or Branch                                                                                          | PR  | Est. Release | Release Version |
 |-----------------------------------------------------|--------------------------|--------------------------------------------------------------------------------------------------------------------------|-----|--------------|-----------------|
-| Browser Compatibility  - support for testing multiple browsers                           | Future |   |  ?   |    |                 |
+| Browser Compatibility                             | Future |  Support for testing multiple browsers  |  ?   |    |                 |
 | Data Seed Improvements                              | Completed | Merged into master branch |     | QTR 4 2020   |                 |
 | Windows Compatibility Conversions for Shell Scripts | Completed              | Merged into master branch |     | QTR 4 2020   |                 |
 | Data Attribute Tag Support from REDCap              | Update: No longer a priority.  Steps can target a specific parent element so we can get around most of this.  Past: Had meeting with Rob Taylor.| https://github.com/aldefouw/redcap_cypress/wiki/10-14-2020-Meeting |     | ?            |                 |
