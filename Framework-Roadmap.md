@@ -8,7 +8,7 @@ The general priority is to keep the Core Tests on pace with Regulatory & Validat
 | 11.1.5 LTS         | Canceled        | https://github.com/aldefouw/redcap_cypress/projects/4  https://github.com/aldefouw/redcap_cypress/tree/v11.1.5 | Q4 2022      |  N/A                                                      |             
 | 13.1.37 LTS        | Released         | https://github.com/users/aldefouw/projects/3                                                                   | Q2 2024      | https://github.com/aldefouw/redcap_cypress/tree/v13.1.37                                                       |              
 | 13.7.15 LTS         | Released          |                                                                                                                |     Q2 20224         |      https://github.com/aldefouw/redcap_cypress/tree/v13.7.15                                                  |     
- |15.x.x LTS | In Development |https://github.com/orgs/vanderbilt-redcap/projects/2 | Q1 2025 | |
+ |15.0.9 LTS | Released |https://redcap.vumc.org/surveys/?__report=K4RAXKEFKRP9K344 | Q1 2025 | |
 
 
 <br class="Apple-interchange-newline">
