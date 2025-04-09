@@ -1,7 +1,7 @@
 ### REDCap Cypress Test Framework
 * [Home](https://github.com/aldefouw/redcap_cypress/wiki)
 * [Framework Roadmap](https://github.com/aldefouw/redcap_cypress/wiki/Framework-Roadmap)
-* [Step Definition Documentation](https://aldefouw.github.io/redcap_cypress/)
+* [Step Definition Documentation](https://vanderbilt-redcap.github.io/redcap_cypress/)
 * [Technical Discussions & Strategy](https://github.com/aldefouw/redcap_cypress/wiki/Technical-Discussion-&-Strategy)
 * [RSVC Automated Features](https://github.com/aldefouw/redcap_cypress/wiki/RSVC-Automated-Features)
 
