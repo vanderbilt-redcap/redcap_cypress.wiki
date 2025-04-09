@@ -14,7 +14,7 @@
 ### Additional Learning
 * [Optional Recommended Software](https://github.com/aldefouw/redcap_cypress/wiki/Optional-Recommended-Software)
 
-### Core Testing Initiative
+### Automated Testing Subcommittee
 * [Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
 
 ### Writing Tests in Gherkin
