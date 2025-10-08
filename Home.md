@@ -25,7 +25,7 @@ Optional but recommended software that might aid in your testing endeavors.
 
 ---
 
-# Core Testing Initiative
+# Automated Testing Subcommittee - Meeting Minutes
 ## [Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
 
 --- 
