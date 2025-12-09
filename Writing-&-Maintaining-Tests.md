@@ -166,10 +166,10 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
 
 ## 8. Best Practice Checklist
 
-- [ ] Use **Step Generator** *or* **VS Code cucumber hints**.
+- [ ] Use **Step Generator** or **VS Code cucumber hints**.
 - [ ] Add `.vscode/settings.json` with `cucumber.features` and `cucumber.glue`.
 - [ ] Enforce **Given–When–Then** structure.
-- [ ] Parameterize steps and use `Background` only when appropriate.
+- [ ] Parameterize new steps and use `Background` only when appropriate.
 - [ ] Tag scenarios for scope control.
 - [ ] Centralize complex workflows in Cypress commands.
 - [ ] Use tables for structured data input.
