@@ -23,7 +23,7 @@
 
 ## 1. Step Discoverability: Step Generator and VS Code Cucumber Hints
 
-To keep language consistent, avoid reinventing steps, and improve developer experience, choose **one** of these discoverability strategies:
+To keep language consistent, avoid reinventing steps, and improve developer experience, use a step discoverability option:
 
 ### Option A: **RCTF Step Generator**
 - Use the **[RCTF Step Generator](https://vanderbilt-redcap.github.io/rctf/docs/)** to review which steps already exist in the RCTF library and how they’re parameterized.
