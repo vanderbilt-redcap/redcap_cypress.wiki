@@ -35,7 +35,7 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
   - [RCTF Docs](https://vanderbilt-redcap.github.io/rctf/docs/)
 
 ### Option B: **VS Code + `cucumberopen.cucumber-official` Hints**
-- Use the built-in `[.vscode](https://github.com/vanderbilt-redcap/redcap_cypress_docker/tree/main/.vscode)` configuration to enable Cucumber hints, step navigation, and auto-complete so authors can discover and use existing steps.
+- Use the built-in [.vscode](https://github.com/vanderbilt-redcap/redcap_cypress_docker/tree/main/.vscode) configuration to enable Cucumber hints, step navigation, and auto-complete so authors can discover and use existing steps.
 
 **Recommended `.vscode/settings.json`:**
 ```jsonc
