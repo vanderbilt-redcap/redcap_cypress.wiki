@@ -2,9 +2,23 @@
 
 > **Goal:** Make tests easy to write, easy to understand, and easy to maintain—while maximizing reuse across EMs, instruments, and institutions.
 
+https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#1-discoverability-first-use-either-the-step-generator-or-vs-code-cucumber-hints
+
+[Step Discoverability: Step Generator and VS Code Cucumber Hints](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#2-usability-best-practices)
+
+https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#3-reusability-best-practices
+
+https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#4-readability-best-practices
+
+https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#5-redcap-specific-considerations
+
+https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#6-step-authoring-guidance
+
+https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#7-operational-tips
+
 ---
 
-## 1. Discoverability First: Use **Either** the Step Generator **or** VS Code Cucumber Hints
+## 1. Step Discoverability: Step Generator and VS Code Cucumber Hints
 
 To keep language consistent, avoid reinventing steps, and improve developer experience, choose **one** of these discoverability strategies:
 
@@ -81,7 +95,7 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
 
 - **One Action per Step**
   ```gherkin
-  When I click "Save"
+  When I click on the button labeled "Save"
   Then I should see "Record created"
   ```
 
@@ -97,7 +111,7 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
 
 ---
 
-## 5. REDCap-Specific Considerations
+## 5. Metadata and Data Considerations
 
 - **PHI & Sensitive Data**
   - Never hard-code real PHI. Use synthetic, anonymized datasets and safe fixtures.
@@ -127,6 +141,7 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
 - **Document New Steps**
   - Refer to the Step Generator for examples and use the JS Docs formatting to support automatic format:
 
+```
 /**
  * @module CSV
  * @author Tintin Nguyen <tin-tin.nguyen@nih.gov>
@@ -134,6 +149,7 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
  * @param {int} num_rows - the number of row sthe CSV file should have
  * @description Verifies number of rows the CSV file should have.
  */
+```
 
 ---
 
@@ -145,7 +161,7 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
 
 ---
 
-## 9. Quick Setup Checklist
+## 8. Best Practice Checklist
 
 - [ ] Choose **Step Generator** *or* **VS Code cucumber hints**.
 - [ ] Add `.vscode/settings.json` with `cucumber.features` and `cucumber.glue`.
