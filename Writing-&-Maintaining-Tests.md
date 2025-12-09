@@ -60,7 +60,7 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
 - **Reuse Existing RCTF Steps Where Possible**
   - Before writing a new step definition or issuing a pull request on [RCTF](https://github.com/vanderbilt-redcap/rctf), **search via the [Step Generator](https://vanderbilt-redcap.github.io/rctf/docs/) or VS Code hints**.
 
-- ** Use `Background` carefully **
+- **Use `Background` carefully**
   - RCTF only resets database on individual .feature files
   - State is held between Scenarios on the same .feature file. 
   - If you do choose to use Background steps, realize that it is repeated in front of EVERY Scenario
