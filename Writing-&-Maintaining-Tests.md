@@ -1,22 +1,24 @@
 # Best Practices Guide  
 
-> **Goal:** Make tests easy to write, easy to understand, and easy to maintain—while maximizing reuse across EMs, instruments, and institutions.
+**Goal:** Make tests easy to write, easy to understand, and easy to maintain.  Maximize reuse.
 
+### Topics: 
 
-[Step Discoverability: Step Generator and VS Code Cucumber Hints](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#1-step-discoverability-step-generator-and-vs-code-cucumber-hints)
+- [Step Discoverability: Step Generator and VS Code Cucumber Hints](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#1-step-discoverability-step-generator-and-vs-code-cucumber-hints)
 
-[Usability Best Practices](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#2-usability-best-practices)
+- [Usability Best Practices](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#2-usability-best-practices)
 
-[Reusability Best Practices](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#3-reusability-best-practices)
+- [Reusability Best Practices](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#3-reusability-best-practices)
 
-[Readability Best Practices](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#4-readability-best-practices)
+- [Readability Best Practices](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#4-readability-best-practices)
 
-[Metadata and Data Considerations](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#5-metadata-and-data-considerations)
+- [Metadata and Data Considerations](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#5-metadata-and-data-considerations)
 
-[Step Authoring Guidance](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#6-step-authoring-guidance)
+- [Step Authoring Guidance](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#6-step-authoring-guidance)
 
-[Operational Tips](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#7-operational-tips)
+- [Operational Tips](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#7-operational-tips)
 
+- [Best Practice Checklist](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#8-best-practice-checklist)
 ---
 
 ## 1. Step Discoverability: Step Generator and VS Code Cucumber Hints
@@ -164,7 +166,7 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
 
 ## 8. Best Practice Checklist
 
-- [ ] Choose **Step Generator** *or* **VS Code cucumber hints**.
+- [ ] Use **Step Generator** *or* **VS Code cucumber hints**.
 - [ ] Add `.vscode/settings.json` with `cucumber.features` and `cucumber.glue`.
 - [ ] Enforce **Given–When–Then** structure.
 - [ ] Parameterize steps and use `Background` only when appropriate.
