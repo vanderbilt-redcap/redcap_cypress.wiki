@@ -1,0 +1,160 @@
+# Best Practices Guide  
+## Gherkin Feature Tests for REDCap Cypress (RCTF)
+
+> **Goal:** Make tests easy to write, easy to understand, and easy to maintain—while maximizing reuse across EMs, instruments, and institutions.
+
+---
+
+## 1. Discoverability First: Use **Either** the Step Generator **or** VS Code Cucumber Hints
+
+To keep language consistent, avoid reinventing steps, and improve developer experience, choose **one** of these discoverability strategies:
+
+### Option A: **RCTF Step Generator**
+- Use the **[RCTF Step Generator](https://vanderbilt-redcap.github.io/rctf/docs/)** to review which steps already exist in the RCTF library and how they’re parameterized.
+- Benefits:
+  - Prevents duplicate steps.
+  - Ensures consistent wording across scenarios.
+  - Makes reusability natural and obvious
+- Reference:  
+  - [RCTF Docs](https://vanderbilt-redcap.github.io/rctf/docs/)
+
+### Option B: **VS Code + `cucumberopen.cucumber-official` Hints**
+- Use the built-in `[.vscode](https://github.com/vanderbilt-redcap/redcap_cypress_docker/tree/main/.vscode)` configuration to enable Cucumber hints, step navigation, and auto-complete so authors can discover and use existing steps.
+
+**Recommended `.vscode/settings.json`:**
+```jsonc
+{
+  "git.repositoryScanMaxDepth": 2, // Allow detection of double nested redcap_rsvc dir
+  "search.useIgnoreFiles": false, // Allow Ctrl-P to find files within redcap_rsvc (included in redcap_cypress/.gitignore)
+  "search.exclude": {
+    "redcap_cypress/cypress/fixtures": true
+  },
+  "cucumber.features": [
+    "redcap_cypress/redcap_rsvc/Feature Tests/**/*.feature", // RSVC features
+    "redcap_cypress/cypress/features/*.feature"              // Standard feature folder
+  ],
+  "cucumber.glue": [
+    "redcap_cypress/node_modules/rctf/step_definitions/*.js",           // RCTF step definitions
+    "redcap_cypress/node_modules/rctf/step_definitions/support/*.js"    // Parameter types (VERY important)
+  ]
+}
+```
+
+
+---
+
+## 2. Usability Best Practices
+
+- **Follow a Clean Given–When–Then Flow**
+  - **Given**: set up state & preconditions.
+  - **When**: perform a single action or user event.
+  - **Then**: assert one clear outcome (UI state, data state, etc.).
+  - Keep steps atomic—avoid compound actions in one step.
+
+- **Single-Outcome Scenarios**
+  - Where possible, scenarios should validate **one behavior** (e.g., “saving a completed instrument creates a record”).
+
+---
+
+## 3. Reusability Best Practices
+
+- **Reuse Existing RCTF Steps Where Possible**
+  - Before writing a new step definition or issuing a pull request on [RCTF](https://github.com/vanderbilt-redcap/rctf), **search via the [Step Generator](https://vanderbilt-redcap.github.io/rctf/docs/) or VS Code hints**.
+
+- ** Use `Background` carefully **
+  - RCTF only resets database on individual .feature files
+  - State is held between Scenarios on the same .feature file. 
+  - If you do choose to use Background steps, realize that it is repeated in front of EVERY Scenario
+
+- **Organize by Functional Area for a set of Feature Tests**
+  - Create .feature files by domain (e.g., `Survey Management`, `Data Entry`, `Longitudinal Events`, `User Rights`, `EM Hooks`).
+
+- **Centralize Complex Actions in Custom Commands**
+  - For multi-step workflows, prefer a **single reusable command** behind a small number of Gherkin steps.
+
+---
+
+## 4. Readability Best Practices
+
+- **Consistent Naming**
+  - Feature: `Feature: Survey Response Validation`
+  - Scenario: `Scenario: Completed survey creates a response record`
+
+- **One Action per Step**
+  ```gherkin
+  When I click "Save"
+  Then I should see "Record created"
+  ```
+
+- **Use Tables for Structured Input**
+  ```gherkin
+  Then I should see a table header and rows containing the following values in a table:
+    | First Name      | Last name |
+    | Jane            | Doe       |
+  ```
+
+- **Comments to Clarify Intent**
+  - Use comments to clarify *why* (intent), not *what* - what should be obvious by the step itself.
+
+---
+
+## 5. REDCap-Specific Considerations
+
+- **PHI & Sensitive Data**
+  - Never hard-code real PHI. Use synthetic, anonymized datasets and safe fixtures.
+
+- **Project Types and Modes**
+  - Test classic vs. longitudinal differences explicitly.
+
+- **Idempotent Setup**
+  - Make project & record setup steps idempotent whenever possible.
+
+- **Stability Over Brittle Assertions**
+  - Assert semantic outcomes rather than brittle selectors.  In other words, look for text that is meaningful and distinct - focusing on the behaviors and what the user sees / experiences rather than how the page itself is built.
+
+---
+
+## 6. Step Authoring Guidance
+
+- **Write Steps at the Right Abstraction Level**
+  - Gherkin steps = **behavioral language**.
+
+- **Design Steps to Be Composable**
+  - Steps should be building blocks usable in different workflows.
+
+- **Keep Parameter Types Strict**
+  - Define clear parameter types in `support` to avoid ambiguous parsing.
+
+- **Document New Steps**
+  - Refer to the Step Generator for examples and use the JS Docs formatting to support automatic format:
+
+/**
+ * @module CSV
+ * @author Tintin Nguyen <tin-tin.nguyen@nih.gov>
+ * @param {string} filename - the filename the downloaded CSV
+ * @param {int} num_rows - the number of row sthe CSV file should have
+ * @description Verifies number of rows the CSV file should have.
+ */
+
+---
+
+## 7. Operational Tips
+
+- **Flake Hunts:** Stabilize commands and look for on screen elements instead of adding sleeps for timing issues.
+- **Selective Runs:** Use tags to control CI pipelines.
+- **Version Awareness:** Annotate scenarios that require specific versions.
+
+---
+
+## 9. Quick Setup Checklist
+
+- [ ] Choose **Step Generator** *or* **VS Code cucumber hints**.
+- [ ] Add `.vscode/settings.json` with `cucumber.features` and `cucumber.glue`.
+- [ ] Enforce **Given–When–Then** structure.
+- [ ] Parameterize steps and use `Background` only when appropriate.
+- [ ] Tag scenarios for scope control.
+- [ ] Centralize complex workflows in Cypress commands.
+- [ ] Use tables for structured data input.
+- [ ] Prefer semantic assertions over brittle UI selectors.
+
+---
