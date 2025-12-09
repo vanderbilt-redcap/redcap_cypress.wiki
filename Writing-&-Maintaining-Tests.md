@@ -7,15 +7,15 @@
 
 [Usability Best Practices](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#2-usability-best-practices)
 
-https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#3-reusability-best-practices
+[Reusability Best Practices](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#3-reusability-best-practices)
 
-https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#4-readability-best-practices
+[Readability Best Practices](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#4-readability-best-practices)
 
-https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#5-redcap-specific-considerations
+[Metadata and Data Considerations](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#5-metadata-and-data-considerations)
 
-https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#6-step-authoring-guidance
+[Step Authoring Guidance](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#6-step-authoring-guidance)
 
-https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#7-operational-tips
+[Operational Tips](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#7-operational-tips)
 
 ---
 
