@@ -1,5 +1,4 @@
 # Best Practices Guide  
-## Gherkin Feature Tests for REDCap Cypress (RCTF)
 
 > **Goal:** Make tests easy to write, easy to understand, and easy to maintain—while maximizing reuse across EMs, instruments, and institutions.
 
