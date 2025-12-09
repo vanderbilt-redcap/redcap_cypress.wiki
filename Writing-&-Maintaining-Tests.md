@@ -2,9 +2,10 @@
 
 > **Goal:** Make tests easy to write, easy to understand, and easy to maintain—while maximizing reuse across EMs, instruments, and institutions.
 
-https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#1-discoverability-first-use-either-the-step-generator-or-vs-code-cucumber-hints
 
-[Step Discoverability: Step Generator and VS Code Cucumber Hints](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#2-usability-best-practices)
+[Step Discoverability: Step Generator and VS Code Cucumber Hints](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#1-step-discoverability-step-generator-and-vs-code-cucumber-hints)
+
+[Usability Best Practices](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#2-usability-best-practices)
 
 https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests#3-reusability-best-practices
 
