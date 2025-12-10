@@ -147,6 +147,7 @@ Add in 3-4 examples below:
   - Never hard-code real PHI. Use synthetic, anonymized datasets and safe fixtures.
 
 - Sample file from RSVC: https://github.com/aldefouw/redcap_rsvc/tree/main/Files
+- Store discrete copies of files for specific REDCap version
 
 - **Project Types and Modes**
   - Test classic vs. longitudinal differences explicitly.
