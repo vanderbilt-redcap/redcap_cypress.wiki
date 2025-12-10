@@ -160,7 +160,7 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
   - Steps should be building blocks usable in different workflows.  Build steps that do a few things well rather than trying to do everything at once.
 
 - **Keep Parameter Types Strict**
-  - Define clear parameter types in `support` to avoid ambiguous parsing.  For example {string} or {int} or {yourCustomParameterTypeHere}
+  - Define clear parameter types in `support` to avoid ambiguous parsing.  For example `{yourCustomParameterTypeHere}`
 
 - **Document New Steps**
   - Refer to the Step Generator for examples and use the JS Docs formatting to support automatic format:
