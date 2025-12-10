@@ -37,26 +37,6 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
 ### Option B: **VS Code + `cucumberopen.cucumber-official` Hints**
 - Use the built-in [.vscode](https://github.com/vanderbilt-redcap/redcap_cypress_docker/tree/main/.vscode) configuration to enable Cucumber hints, step navigation, and auto-complete so authors can discover and use existing steps.
 
-**Recommended `.vscode/settings.json`:**
-```jsonc
-{
-  "git.repositoryScanMaxDepth": 2, // Allow detection of double nested redcap_rsvc dir
-  "search.useIgnoreFiles": false, // Allow Ctrl-P to find files within redcap_rsvc (included in redcap_cypress/.gitignore)
-  "search.exclude": {
-    "redcap_cypress/cypress/fixtures": true
-  },
-  "cucumber.features": [
-    "redcap_cypress/redcap_rsvc/Feature Tests/**/*.feature", // RSVC features
-    "redcap_cypress/cypress/features/*.feature"              // Standard feature folder
-  ],
-  "cucumber.glue": [
-    "redcap_cypress/node_modules/rctf/step_definitions/*.js",           // RCTF step definitions
-    "redcap_cypress/node_modules/rctf/step_definitions/support/*.js"    // Parameter types (VERY important)
-  ]
-}
-```
-
-
 ---
 
 ## 2. Usability Best Practices
