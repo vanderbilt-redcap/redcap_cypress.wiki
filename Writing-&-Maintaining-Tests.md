@@ -110,7 +110,29 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
   ```
 
 - **Comments to Clarify Intent**
-  - Use comments to clarify *why* (intent), not *what* - what should be obvious by the step itself.
+  - Most powerful use of comments is to clarify *why* - most actions are self-evident by the step itself
+  - However, comments can also be used to outline a functional requirement block, for example: 
+
+```
+    #FUNCTIONAL_REQUIREMENT
+
+    ##ACTION Restore deleted file
+        When I click on the icon labeled "Restore deleted file" in the row labeled "testusers_bulkupload.csv"
+        Then I should see a dialog containing the following text: "File: testusers_bulkupload.csv"
+        When I click on the button labeled "Restore"
+        Then I should see a dialog containing the following text: "SUCCESS!"
+        And I click on the button labeled "Close"
+   
+    ##VERIFY file in File Repository
+        When I click on the link labeled "File Repository"
+        Then I should see a table header and rows containing the following values in the file repository table:
+            | Name                     | Time Uploaded    | Comments                |
+            | Data Export Files        |                  |                         |
+            | PDF Snapshot Archive     |                  |                         |
+            | Recycle Bin              |                  |                         |
+            | testusers_bulkupload.csv | mm/dd/yyyy hh:mm | Uploaded by test_admin. |
+```
+
 
 ---
 
