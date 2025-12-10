@@ -69,6 +69,7 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
 
 - **Single-Outcome Scenarios**
   - Where possible, scenarios should validate **one behavior** (e.g., “saving a completed instrument creates a record”).
+  - This isn't always possible or practical, but it's a good guideline to aim for if in doubt
 
 ---
 
