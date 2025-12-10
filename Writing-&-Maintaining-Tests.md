@@ -93,6 +93,8 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
 
 ## 4. Readability Best Practices
 
+Add in 3-4 examples below:
+
 - **Consistent Naming**
   - Feature: `Feature: Survey Response Validation`
   - Scenario: `Scenario: Completed survey creates a response record`
