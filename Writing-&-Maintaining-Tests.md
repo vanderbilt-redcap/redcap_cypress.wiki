@@ -110,8 +110,10 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
   ```
 
 - **Comments to Clarify Intent**
-  - Most powerful use of comments is to clarify *why* - most actions are self-evident by the step itself
-  - However, comments can also be used to outline a functional requirement block, for example: 
+  - Most powerful use of comments is to clarify *why* - what steps do is mostly self-evident
+  - Comment anything surprising, unexpected, or unclear
+
+  - For Functional Requirements, comments can also be used to outline a functional requirement block, for example: 
 
 ```
     #FUNCTIONAL_REQUIREMENT
@@ -144,24 +146,21 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
 - **Project Types and Modes**
   - Test classic vs. longitudinal differences explicitly.
 
-- **Idempotent Setup**
-  - Make project & record setup steps idempotent whenever possible.
-
 - **Stability Over Brittle Assertions**
-  - Assert semantic outcomes rather than brittle selectors.  In other words, look for text that is meaningful and distinct - focusing on the behaviors and what the user sees / experiences rather than how the page itself is built.
+  - Assert semantic outcomes rather than brittle selectors.  In other words, look for text that is meaningful and distinct - focusing on the behaviors and what the user sees / experiences rather than how the page itself is built.  Most steps are robust enough to handle proper selection.
 
 ---
 
 ## 6. Step Authoring Guidance
 
 - **Write Steps at the Right Abstraction Level**
-  - Gherkin steps = **behavioral language**.
+  - Gherkin steps = **behavioral language**. This is why Gherkin is often used in Behavior Driven Language.  Even if you are writing them for your own feature, avoid using specific selectors and instead focus on the behavior that drives a feature to work.
 
 - **Design Steps to Be Composable**
-  - Steps should be building blocks usable in different workflows.
+  - Steps should be building blocks usable in different workflows.  Build steps that do a few things well rather than trying to do everything at once.
 
 - **Keep Parameter Types Strict**
-  - Define clear parameter types in `support` to avoid ambiguous parsing.
+  - Define clear parameter types in `support` to avoid ambiguous parsing.  For example {string} or {int} or {yourCustomParameterTypeHere}
 
 - **Document New Steps**
   - Refer to the Step Generator for examples and use the JS Docs formatting to support automatic format:
@@ -180,7 +179,7 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
 
 ## 7. Operational Tips
 
-- **Flake Hunts:** Stabilize commands and look for on screen elements instead of adding sleeps for timing issues.
+- **Flake Hunts:** Stabilize commands and look for on screen elements instead of adding sleeps for timing issues.  Only use sleeps for initial troubleshooting, if at all.
 - **Selective Runs:** Use tags to control CI pipelines.
 - **Version Awareness:** Annotate scenarios that require specific versions.
 
