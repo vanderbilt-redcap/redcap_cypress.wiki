@@ -6,7 +6,7 @@
 * [RSVC Automated Features](https://github.com/aldefouw/redcap_cypress/wiki/RSVC-Automated-Features)
 
 ### Best Practices 
-* [Writing & Maintaining Tests]()
+* [Writing & Maintaining Tests](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests)
 
 
 ### Getting Started
