@@ -155,7 +155,7 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
 ## 6. Step Authoring Guidance
 
 - **Write Steps at the Right Abstraction Level**
-  - Gherkin steps = **behavioral language**. This is why Gherkin is often used in Behavior Driven Language.  Even if you are writing them for your own feature, avoid using specific selectors and instead focus on the behavior that drives a feature to work.
+  - Gherkin steps = **behavioral language**. This is why Gherkin is often used in Behavior Driven Development.  Even if you are writing them for your own feature, avoid using specific selectors and instead focus on the behavior that drives a feature to work.
 
 - **Design Steps to Be Composable**
   - Steps should be building blocks usable in different workflows.  Build steps that do a few things well rather than trying to do everything at once.
