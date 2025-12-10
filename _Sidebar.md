@@ -7,7 +7,12 @@
 
 ### Best Practices 
 * [Writing & Maintaining Tests](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests)
-
+* [CI/CD Integration](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/CI-CD-Integration)
+* [Environment & Configuration](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Environment-&-Configuration)
+* [Test Data Strategy](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Test-Data-Strategy)
+* [Test Review & Deprecation](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Test-Review-&-Deprecation)
+* [Change Management](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Change-Management)
+* [Test Coverage & Instrumentation](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Test-Coverage-&-Instrumentation)
 
 ### Getting Started
 * [INSTALLATION GUIDE (NEWEST)](https://github.com/aldefouw/redcap_cypress/wiki/Installation-Notes)
