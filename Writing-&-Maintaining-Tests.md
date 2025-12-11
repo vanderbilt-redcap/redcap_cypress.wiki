@@ -40,6 +40,7 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
   - The tab key can be used to quickly navigate to the portions of the snippet that will need to be edited.
   - All code snippets can be listed by via `View -> Command Pallete -> Snippets: Insert Snippet`
   - Code snippets can be added or edited by modifying [this file](https://github.com/vanderbilt-redcap/redcap_cypress_docker/blob/main/.vscode/rctf.code-snippets) and submitting a pull request
+  - Code snippets are validated to make sure they stay in sync with recommended steps via [get-step-usage.sh](https://github.com/vanderbilt-redcap/rctf/blob/main/get-step-usage.sh)
 
 ### Option C: **VS Code + `cucumberopen.cucumber-official` Hints**
 - Use the built-in [.vscode](https://github.com/vanderbilt-redcap/redcap_cypress_docker/tree/main/.vscode) configuration to enable Cucumber hints, step navigation, and auto-complete so authors can discover and use existing steps.  This is enabled automatically when using the [REDCap Cypress Developer Toolkit](https://github.com/vanderbilt-redcap/redcap_cypress_docker/).
