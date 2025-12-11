@@ -36,7 +36,7 @@ To keep language consistent, avoid reinventing steps, and improve developer expe
 
 ### Option B: **VS Code Snippets**
 - When developing using VS Code and the [REDCap Cypress Developer Toolkit](https://github.com/vanderbilt-redcap/redcap_cypress_docker/), a number of code snippets will automatically be suggested when editing `.feature` files and typing common keywords like `login`, `project`, etc.:
-  - <img width="654" height="206" alt="image" src="https://github.com/user-attachments/assets/d5bd5b1d-d25d-424e-9895-32645c0ed1da" />
+  - <img width="654" height="206" alt="image" src="https://github.com/user-attachments/assets/f6fea366-6ea6-4380-b03b-13c03bbef7e8" />
   - The tab key can be used to quickly navigate to the portions of the snippet that will need to be edited.
   - All code snippets can be listed by via `View -> Command Pallete -> Snippets: Insert Snippet`
   - Code snippets can be added or edited by modifying [this file](https://github.com/vanderbilt-redcap/redcap_cypress_docker/blob/main/.vscode/rctf.code-snippets) and submitting a pull request
