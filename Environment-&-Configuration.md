@@ -53,7 +53,7 @@
 ## 4. Recommended Folder Structure
 
 **Institution Specific Tests or RSVC Feature Tests**
-
+```
 redcap_cypress_docker/
 ├── cypress/
 │   ├── features/           # Test specs
@@ -61,9 +61,11 @@ redcap_cypress_docker/
 │   ├── support/            # Custom commands
 │   ├── cypress.config.js   # Cypress configuration
 │   ├── cypress.env.json    # Environment-specific configs
+```
 
 **External Module Tests**
 
+```
 redcap_cypress_docker/
 ├── modules/                                 # External Modules mounted for testing inside the container
 │   ├── some_module_v1.0.0/                  # One EM version per folder (pins config & behavior for reproducible tests)
@@ -74,8 +76,7 @@ redcap_cypress_docker/
 │   ├──   ├──   ├──   ├── dictionaries/      # Controlled data dictionaries that are imported within feature tests
 │   ├──   ├──   ├──   ├── import_files/      # Input payloads for REDCap imports (records, metadata, instruments)
 │   ├──   ├──   ├── step_definitions/        # RCTF Step Definitions: bind Gherkin steps to Cypress implementations
-
-
+```
 
 ## 5. Additional Tips
 
