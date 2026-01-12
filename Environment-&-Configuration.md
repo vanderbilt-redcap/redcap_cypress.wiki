@@ -1,0 +1,61 @@
+
+# Best Practices Guide for Environment and Configuration
+
+## 1. Align Test Environment with Purpose
+- **Instance-Specific Feature Tests**  
+  If you are running **feature tests tailored to your institution’s REDCap instance** (e.g., custom External Modules, hooks, or unique configurations), your test environment should **mirror production as closely as possible**:
+  - Same **REDCap version**
+  - Matching PHP, MySQL/MariaDB, and web server configurations.  Exception might be authentication.  Likely want to use database accounts.
+  - Similar External Modules and settings enabled.  
+  This ensures tests accurately reflect real-world behavior and reduces false positives/negatives.
+
+- **Consortium-Wide RSVC Tests**  
+  If your goal is to **contribute to RSVC (REDCap Standardized Validation & Compliance) tests**, you do **not** need a production-like environment.  
+  Instead, use the official **`redcap_docker` repository** maintained by Vanderbilt:  
+- [https://github.com/vanderbilt-redcap/redcap_docker](https://github.com/vanderbilt-redcap/redcap_docker) standardized REDCap instance ideal for writing and validating RSVC tests without institutional dependencies.
+
+---
+
+## 2. Managing Test Environments
+- **Use Dedicated Test Instances**  
+  - **Never EVER run Cypress tests against production REDCap environments.**
+  - Maintain separate environments for **development**, **staging**, and **CI/CD pipelines**.
+- **Automate Environment Setup**  
+  - Use scripts or containerization (e.g., Docker) to provision REDCap test environments consistently.  
+  - Make sure to point Cypress at the correct MySQL instance.
+- **Version Alignment**  
+  - Ensure REDCap version in test environments matches the target deployment version.  
+  - Pin Cypress and plugin versions in `package.json` to avoid unexpected breaking changes.
+- **Environment Isolation**  
+  - For parallel test execution, consider ephemeral (i.e. throw away) environments (e.g., Docker + CI runners).
+
+---
+
+## 3. Handling Secrets and Environment Variables Securely
+- **Use `.env` Files with Caution**  
+  - Store sensitive values (API tokens, REDCap credentials) in `.env` files, but **never commit them to Git**.  
+  - Add `.env` to `.gitignore`.
+- **Leverage Cypress `env` Configuration**  
+  - Define non-sensitive defaults in `cypress.config.js`.  
+  - Inject secrets at runtime via CI/CD environment variables.
+- **CI/CD Secret Management**  
+  - Use your CI/CD platform’s secret vault (e.g., GitHub Actions Secrets, GitLab CI Variables).  
+  - Rotate credentials regularly and enforce least privilege.
+- **Avoid Hardcoding**  
+  - Never hardcode credentials or URLs in test specs or configs.  
+  - Use `Cypress.env('VAR_NAME')` for dynamic access.
+- **Audit and Logging**  
+  - Ensure test logs do not expose secrets.  
+  - Mask sensitive values in screenshots or video recordings.
+
+---
+
+## 4. Recommended Folder Structure
+
+
+
+## 5. Additional Tips
+
+- Use Feature Flags for toggling REDCap modules or EMs in tests.
+- Consider snapshot Testing for REDCap UI changes to detect regressions.
+- Consider network stubbing for external API calls to avoid dependency on external systems.
