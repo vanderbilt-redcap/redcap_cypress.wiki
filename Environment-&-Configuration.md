@@ -61,12 +61,12 @@
 redcap_cypress_docker/
 ├── redcap_cypress/
 ├── ├── cypress/
-│   ├──   ├── features/        # Test specs
+│   ├──   ├── features/           # Default test feature folder
 │   ├──   ├── fixtures/           # Test data
 │   ├──   ├── support/            # Custom commands
 │   ├──   ├── cypress.config.js   # Cypress configuration
 │   ├──   ├── cypress.env.json    # Environment-specific configs
-│   ├── redcap_rsvc/           # Test specs
+│   ├── redcap_rsvc/              # RSVC Feature tests are contained here
 ```
 
 **External Module Tests**
