@@ -86,7 +86,60 @@ redcap_cypress_docker/
 
 ## 5. Additional Tips
 
-- Use Feature Flags for toggling REDCap modules or EMs in tests.
+- Use Feature Flags / Action Tags for running specific types of features OR toggling REDCap modules or EMs in tests
+
+Command Run Example: 
+
+```
+cypress run --env tags="@important"
+```
+
+
+Sample Feature with flag: 
+```
+@important
+Feature: Very Important REDCap Feature
+
+  As a REDCap end user
+  I want to see this very important feature is functioning as expected
+
+  Scenario: Important Functionality in Action
+    Given I login to REDCap with the user "Test_Admin"
+    When I click on the link labeled "Control Center"
+    And I click on the link labeled "Administrator Privileges"
+    Then I should see "Set administrator privileges"
+    And I should see a table header and rows containing the following values in the administrators table:
+      | Administrators          |
+      | Test_Admin (Admin User) |
+```
+
+We could also use to disable and enable features within REDCap ... 
+
+No tag on this run:
+```
+cypress run
+```
+
+We could configure RCTF to detect EMs as enabled or disabled globally: 
+
+```
+@enableEM
+Feature: External Module Behavior
+
+  Scenario: EM is active
+    Given the EM is enabled
+    When I perform an action that depends on the EM
+    Then I should see EM-specific behavior
+
+@disableEM
+  Scenario: EM is inactive
+    Given the EM is disabled
+    When I perform the same action
+    Then I should NOT see EM-specific behavior
+```
+
+
+
 - Consider snapshot Testing for REDCap UI changes to detect regressions.
 - Consider network stubbing for external API calls to avoid dependency on external systems.
 Example:
