@@ -89,3 +89,5 @@ redcap_cypress_docker/
 - Use Feature Flags for toggling REDCap modules or EMs in tests.
 - Consider snapshot Testing for REDCap UI changes to detect regressions.
 - Consider network stubbing for external API calls to avoid dependency on external systems.
+Example:
+https://github.com/vanderbilt-redcap/redcap_docker/blob/main/docker-compose.yml
