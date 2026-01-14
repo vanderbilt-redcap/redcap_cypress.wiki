@@ -81,7 +81,7 @@ redcap_cypress_docker/
 │   ├──   ├──   ├──   ├── cdisc_files/       # Domain: CDISC reference files used for validation (ODM XML files)
 │   ├──   ├──   ├──   ├── dictionaries/      # Controlled data dictionaries that are imported within feature tests
 │   ├──   ├──   ├──   ├── import_files/      # Input payloads for REDCap imports (records, metadata, instruments)
-│   ├──   ├──   ├── step_definitions/        # RCTF Step Definitions: bind Gherkin steps to Cypress implementations
+│   ├──   ├──   ├── step_definitions/        # Custom Step Definitions for RCTF: bind Gherkin steps to Cypress implementations
 ```
 
 ## 5. Additional Tips
