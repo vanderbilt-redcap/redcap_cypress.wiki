@@ -62,11 +62,11 @@ redcap_cypress_docker/
 ├── redcap_cypress/
 ├── ├── cypress/
 │   ├──   ├── features/        # Test specs
+│   ├──   ├── fixtures/           # Test data
+│   ├──   ├── support/            # Custom commands
+│   ├──   ├── cypress.config.js   # Cypress configuration
+│   ├──   ├── cypress.env.json    # Environment-specific configs
 │   ├── redcap_rsvc/           # Test specs
-│   ├── fixtures/           # Test data
-│   ├── support/            # Custom commands
-│   ├── cypress.config.js   # Cypress configuration
-│   ├── cypress.env.json    # Environment-specific configs
 ```
 
 **External Module Tests**
