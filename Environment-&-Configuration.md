@@ -3,6 +3,9 @@
 
 ## 1. Align Test Environment with Purpose
 - **Site-Specific Feature Tests**  
+
+<img alt="SiteSpecific" src="https://github.com/user-attachments/assets/e327f517-dbe4-4139-8f27-9c2552cfbad5" />
+
   If you are running **feature tests tailored to your institution’s REDCap instance** (e.g., custom External Modules, hooks, or unique configurations), your test environment should **mirror production as closely as possible**:
   - Same **REDCap version**
   - Matching PHP, MySQL/MariaDB, and web server configurations.  Exception might be authentication.  Likely want to use database accounts.
