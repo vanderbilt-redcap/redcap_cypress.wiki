@@ -9,8 +9,8 @@
   If you are running **feature tests tailored to your institution’s REDCap instance** (e.g., custom External Modules, hooks, or unique configurations), your test environment should **mirror production as closely as possible**:
   - Same **REDCap version**
   - Matching PHP, MySQL/MariaDB, and web server configurations.  Exception might be authentication.  Likely want to use database accounts.
-  - Similar External Modules and settings enabled.  
-  This ensures tests accurately reflect real-world behavior and reduces false positives/negatives.
+  - **Similar External Modules and settings enabled.**  
+  This ensures tests accurately reflect real-world behavior and reduces false positives/negatives.  NOTE: RCTF support for global external module enable / disable not yet supported.
 
 
 - **Consortium-Wide RSVC Tests**  
