@@ -59,8 +59,10 @@
 **Institution Specific Tests or RSVC Feature Tests**
 ```
 redcap_cypress_docker/
-├── cypress/
-│   ├── features/           # Test specs
+├── redcap_cypress/
+├── ├── cypress/
+│   ├──   ├── features/        # Test specs
+│   ├── redcap_rsvc/           # Test specs
 │   ├── fixtures/           # Test data
 │   ├── support/            # Custom commands
 │   ├── cypress.config.js   # Cypress configuration
