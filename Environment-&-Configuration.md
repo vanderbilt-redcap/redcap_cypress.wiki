@@ -29,7 +29,6 @@
   - Make sure to point Cypress at the correct MySQL instance.
 - **Version Alignment**  
   - Ensure REDCap version in test environments matches the target deployment version.  
-  - Pin Cypress and plugin versions in `package.json` to avoid unexpected breaking changes.
   - More version guidance located [here](https://github.com/vanderbilt-redcap/redcap_cypress_docker?tab=readme-ov-file#changing-redcap-versions)
 - **Environment Isolation**  
   - For parallel test execution, consider ephemeral (i.e. throw away) environments (e.g., Docker + CI runners).
