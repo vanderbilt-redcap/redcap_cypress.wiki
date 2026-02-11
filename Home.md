@@ -22,7 +22,7 @@ Optional but recommended software that might aid in your testing endeavors.
 
 ---
 
-## Automated Testing Subcommittee - Meeting Minutes
+## Automated Testing Subcommittee
 [Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
 
 --- 
