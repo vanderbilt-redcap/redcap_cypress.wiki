@@ -1,6 +1,5 @@
 ### REDCap Cypress Test Framework
 * [Home](https://github.com/aldefouw/redcap_cypress/wiki)
-* [Framework Roadmap](https://github.com/aldefouw/redcap_cypress/wiki/Framework-Roadmap)
 * [Step Definition Documentation](https://vanderbilt-redcap.github.io/redcap_cypress/)
 * [Technical Discussions & Strategy](https://github.com/aldefouw/redcap_cypress/wiki/Technical-Discussion-&-Strategy)
 
@@ -36,3 +35,4 @@
 * [Installation Notes](https://github.com/aldefouw/redcap_cypress/wiki/Installation-Notes)
 * [Pre Requisites to Using & Installing Framework](https://github.com/aldefouw/redcap_cypress/wiki/Pre-Requisites-to-Using-&-Installing-Framework)
 * [Installing the Cypress Framework](https://github.com/aldefouw/redcap_cypress/wiki/Installing-the-Cypress-Framework)
+* [Framework Roadmap](https://github.com/aldefouw/redcap_cypress/wiki/Framework-Roadmap)
