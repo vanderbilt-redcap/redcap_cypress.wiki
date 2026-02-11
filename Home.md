@@ -13,9 +13,6 @@ How to run the REDCap Cypress Test Suite.
 
 ---
 
-# REDCap Cypress Test Framework Roadmap
-### [View Roadmap](https://github.com/aldefouw/redcap_cypress/wiki/Framework-Roadmap)
----
 
 # Additional Learning
 
