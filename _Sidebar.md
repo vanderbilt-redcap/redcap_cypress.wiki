@@ -14,9 +14,6 @@
 * [Test Coverage & Instrumentation](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Test-Coverage-&-Instrumentation)
 
 ### Getting Started
-* [INSTALLATION GUIDE (NEWEST)](https://github.com/aldefouw/redcap_cypress/wiki/Installation-Notes)
-* [Pre Requisites to Using & Installing Framework](https://github.com/aldefouw/redcap_cypress/wiki/Pre-Requisites-to-Using-&-Installing-Framework)
-* [Installing the Cypress Framework](https://github.com/aldefouw/redcap_cypress/wiki/Installing-the-Cypress-Framework)
 * [Run the REDCap Cypress Test Suite](https://github.com/aldefouw/redcap_cypress/wiki/Run-the-REDCap-Cypress-Test-Suite)
 
 ### Additional Learning
@@ -33,3 +30,9 @@
 * [Template: Manual-to-Automatic-Scenario-Mapping](https://github.com/aldefouw/redcap_cypress/wiki/Template:-Manual-to-Automatic-Scenario-Mapping)
 * [Sample Gherkin Scenarios](https://github.com/aldefouw/redcap_cypress/wiki/Sample-Gherkin)
 * [General Gherkin Structure](https://github.com/aldefouw/redcap_cypress/wiki/General-Gherkin-Structure)
+
+
+### Archived Documentation
+* [Installation Notes](https://github.com/aldefouw/redcap_cypress/wiki/Installation-Notes)
+* [Pre Requisites to Using & Installing Framework](https://github.com/aldefouw/redcap_cypress/wiki/Pre-Requisites-to-Using-&-Installing-Framework)
+* [Installing the Cypress Framework](https://github.com/aldefouw/redcap_cypress/wiki/Installing-the-Cypress-Framework)
