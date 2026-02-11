@@ -14,9 +14,7 @@
 * [Change Management](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Change-Management)
 * [Test Coverage & Instrumentation](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Test-Coverage-&-Instrumentation)
 
-
-
-### Additional Learning
+### Recommended Software
 * [Optional Recommended Software](https://github.com/aldefouw/redcap_cypress/wiki/Optional-Recommended-Software)
 
 ### Automated Testing Subcommittee
