@@ -77,7 +77,7 @@ redcap_cypress_docker/
 │   ├── some_module_v1.0.0/                  # One EM version per folder (pins config & behavior for reproducible tests)
 │   ├──   ├── automated_tests/               # RCTF-specific test features that live alongside the module
 │   ├──   ├──   ├── commands/                # Custom Cypress commands (e.g., login helpers, reusable UI actions)
-│   ├──   ├──   ├── fixtures/                # Static test data files consumed by feature tests
+│   ├──   ├──   ├── files/                   # Static test data files consumed by feature tests
 │   ├──   ├──   ├──   ├── cdisc_files/       # Domain: CDISC reference files used for validation (ODM XML files)
 │   ├──   ├──   ├──   ├── dictionaries/      # Controlled data dictionaries that are imported within feature tests
 │   ├──   ├──   ├──   ├── import_files/      # Input payloads for REDCap imports (records, metadata, instruments)
