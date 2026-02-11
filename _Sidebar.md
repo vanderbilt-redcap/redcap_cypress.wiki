@@ -25,9 +25,6 @@
 * [RSVC Automated Features](https://github.com/aldefouw/redcap_cypress/wiki/RSVC-Automated-Features)
 
 ### Writing Tests in Gherkin
-* [Merging Manual Validation into Automatic Tests](https://github.com/aldefouw/redcap_cypress/wiki/Merging-Manual-Validation-with-Automatic-Testing)
-* [Template: Manual-to-Automatic-Scenario-Mapping](https://github.com/aldefouw/redcap_cypress/wiki/Template:-Manual-to-Automatic-Scenario-Mapping)
-* [Sample Gherkin Scenarios](https://github.com/aldefouw/redcap_cypress/wiki/Sample-Gherkin)
 * [General Gherkin Structure](https://github.com/aldefouw/redcap_cypress/wiki/General-Gherkin-Structure)
 
 
@@ -39,3 +36,6 @@ _This is retained for historical reference.  Please see [Developer Toolkit READM
 * [Pre Requisites to Using & Installing Framework](https://github.com/aldefouw/redcap_cypress/wiki/Pre-Requisites-to-Using-&-Installing-Framework)
 * [Installing the Cypress Framework](https://github.com/aldefouw/redcap_cypress/wiki/Installing-the-Cypress-Framework)
 * [Framework Roadmap](https://github.com/aldefouw/redcap_cypress/wiki/Framework-Roadmap)
+* [Merging Manual Validation into Automatic Tests](https://github.com/aldefouw/redcap_cypress/wiki/Merging-Manual-Validation-with-Automatic-Testing)
+* [Template: Manual-to-Automatic-Scenario-Mapping](https://github.com/aldefouw/redcap_cypress/wiki/Template:-Manual-to-Automatic-Scenario-Mapping)
+* [Sample Gherkin Scenarios](https://github.com/aldefouw/redcap_cypress/wiki/Sample-Gherkin)
