@@ -1,7 +1,9 @@
 ### REDCap Cypress Test Framework
 * [Home](https://github.com/aldefouw/redcap_cypress/wiki)
 * [Step Definition Documentation](https://vanderbilt-redcap.github.io/redcap_cypress/)
-* [Technical Discussions & Strategy](https://github.com/aldefouw/redcap_cypress/wiki/Technical-Discussion-&-Strategy)
+
+### Getting Started
+* [Run the REDCap Cypress Test Suite](https://github.com/aldefouw/redcap_cypress/wiki/Run-the-REDCap-Cypress-Test-Suite)
 
 ### Best Practices 
 * [Writing & Maintaining Tests](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests)
@@ -12,8 +14,7 @@
 * [Change Management](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Change-Management)
 * [Test Coverage & Instrumentation](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Test-Coverage-&-Instrumentation)
 
-### Getting Started
-* [Run the REDCap Cypress Test Suite](https://github.com/aldefouw/redcap_cypress/wiki/Run-the-REDCap-Cypress-Test-Suite)
+
 
 ### Additional Learning
 * [Optional Recommended Software](https://github.com/aldefouw/redcap_cypress/wiki/Optional-Recommended-Software)
@@ -39,3 +40,4 @@ _This is retained for historical reference.  Please see [Developer Toolkit READM
 * [Merging Manual Validation into Automatic Tests](https://github.com/aldefouw/redcap_cypress/wiki/Merging-Manual-Validation-with-Automatic-Testing)
 * [Template: Manual-to-Automatic-Scenario-Mapping](https://github.com/aldefouw/redcap_cypress/wiki/Template:-Manual-to-Automatic-Scenario-Mapping)
 * [Sample Gherkin Scenarios](https://github.com/aldefouw/redcap_cypress/wiki/Sample-Gherkin)
+* [Technical Discussions & Strategy](https://github.com/aldefouw/redcap_cypress/wiki/Technical-Discussion-&-Strategy)
