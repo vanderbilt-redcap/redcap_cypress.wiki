@@ -3,7 +3,7 @@ This document is a work-in-progress, and we are open to suggestions.
 If you have suggestions about how to improve this documentation, please contact aldefouw@medicine.wisc.edu or open a [pull request](https://github.com/vanderbilt-redcap/redcap_cypress/pulls).
 
 ---
-# Getting Started
+## Getting Started
 
 How to run the REDCap Cypress Test Suite:
 
@@ -13,7 +13,7 @@ How to run the REDCap Cypress Test Suite:
 ---
 
 
-# Recommended Software
+## Recommended Software
 
 Optional but recommended software that might aid in your testing endeavors.
 
@@ -22,10 +22,10 @@ Optional but recommended software that might aid in your testing endeavors.
 
 ---
 
-# Automated Testing Subcommittee - Meeting Minutes
+## Automated Testing Subcommittee - Meeting Minutes
 [Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
 
 --- 
-# Writing Tests in Gherkin
+## Writing Tests in Gherkin
 * [Step Definition Documentation](https://vanderbilt-redcap.github.io/redcap_cypress/) - this page contains all of the currently documented Step Definitions available
 * [General Gherkin Structure](https://github.com/aldefouw/redcap_cypress/wiki/General-Gherkin-Structure)
