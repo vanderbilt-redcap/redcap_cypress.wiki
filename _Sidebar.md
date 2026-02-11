@@ -3,7 +3,6 @@
 * [Framework Roadmap](https://github.com/aldefouw/redcap_cypress/wiki/Framework-Roadmap)
 * [Step Definition Documentation](https://vanderbilt-redcap.github.io/redcap_cypress/)
 * [Technical Discussions & Strategy](https://github.com/aldefouw/redcap_cypress/wiki/Technical-Discussion-&-Strategy)
-* [RSVC Automated Features](https://github.com/aldefouw/redcap_cypress/wiki/RSVC-Automated-Features)
 
 ### Best Practices 
 * [Writing & Maintaining Tests](https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Writing-&-Maintaining-Tests)
@@ -25,6 +24,9 @@
 
 ### Automated Testing Subcommittee
 * [Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
+
+### RSVC Related
+* [RSVC Automated Features](https://github.com/aldefouw/redcap_cypress/wiki/RSVC-Automated-Features)
 
 ### Writing Tests in Gherkin
 * [Merging Manual Validation into Automatic Tests](https://github.com/aldefouw/redcap_cypress/wiki/Merging-Manual-Validation-with-Automatic-Testing)
