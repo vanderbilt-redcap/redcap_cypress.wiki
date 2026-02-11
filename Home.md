@@ -7,23 +7,23 @@ If you have suggestions about how to improve this documentation, please contact 
 
 How to run the REDCap Cypress Test Suite:
 
-## [Run the REDCap Cypress Test Suite](https://github.com/aldefouw/redcap_cypress/wiki/Run-the-REDCap-Cypress-Test-Suite)
+[Run the REDCap Cypress Test Suite](https://github.com/aldefouw/redcap_cypress/wiki/Run-the-REDCap-Cypress-Test-Suite)
 
 
 ---
 
 
-# Additional Learning
+# Recommended Software
 
 Optional but recommended software that might aid in your testing endeavors.
 
-## [Optional / Recommended Software](https://github.com/aldefouw/redcap_cypress/wiki/Optional-Recommended-Software) 
+[Optional / Recommended Software](https://github.com/aldefouw/redcap_cypress/wiki/Optional-Recommended-Software) 
 
 
 ---
 
 # Automated Testing Subcommittee - Meeting Minutes
-## [Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
+[Meeting Minutes](https://github.com/aldefouw/redcap_cypress/wiki/Meeting-Minutes)
 
 --- 
 # Writing Tests in Gherkin
