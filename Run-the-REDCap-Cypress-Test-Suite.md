@@ -1,28 +1,30 @@
+## Recommended: Download the REDCap Cypress Developer Toolkit 
+
+The fastest way to get started with testing in the REDCap Cypress Testing Framework is to download the developer toolkit here: 
+https://github.com/vanderbilt-redcap/redcap_cypress_docker
+
+Please read the README.md before proceeding.
+
+
 ## Open Cypress Test Suite
 
-Most of your work in Cypress will be done in the Cypress Debug Window.  
+If you are using the REDCap Cypress Developer Toolkit, starting the test environment is easy - just one command:
 
-To launch it, issue the following command at your REDCap Cypress Test Suite folder:
+`./run.sh`
 
-```
-npx cypress open
-```
-
-
-Note: Please change your directory to the REDCap Cypress Test Suite folder if you have not by issuing a command like the following:
-
-```
-cd /path/to/your/redcap_cypress/folder/
-```
 
 
 ## Headless Mode
-After your test suite is mature, it will be faster to run your tests in headless mode. 
+If you run your tests in a Continuous Integration (CI) pipeline, you will want to run the tests in headless mode. 
 
-To do so, issue the following command:
+To do so, issue the following command at the `redcap_cypress` directory: 
 
 ```
 npx cypress run
 ```
 
-Note that headless mode is how the tests are always run in the Continuous Integration implementation.
+You can add several arguments to run command.  Below is an example of what Vanderbilt runs in the pipeline:
+
+```
+            CYPRESS_prettyEnabled=true npx cypress run --record --key $RECORD_KEY --parallel --group core-tests --browser chrome --reporter junit --reporter-options=mochaFile=coverage/test-results/[hash].xml || true
+```
