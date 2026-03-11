@@ -46,7 +46,7 @@ Real Endpoint Data | Actual REDCap API/DB interactions | Integration & end-to-en
 
 
 
-## 🔄 4. Mocks vs. Real Endpoints
+# 🔄 4. Mocks vs. Real Endpoints
 ### ✔ 4.1 Prefer Mocks by Default
 Mocks provide the best combination of:
 
