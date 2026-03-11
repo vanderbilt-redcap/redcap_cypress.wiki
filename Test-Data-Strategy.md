@@ -92,44 +92,9 @@ Might not be possible to connect
 
 
 
+<hr /> 
 
-
-<hr>
-<h2>🧼 <strong>5.2 Benefits of a Full Reset</strong></h2>
-<p>A full reset simulates:</p>
-<ul>
-<li>a clean REDCap install</li>
-<li>a separate REDCap instance</li>
-<li>default EM state (consider EM global configuraiton)</li>
-<li>no residual users/projects/config</li>
-<li>no lingering logs or project artifacts</li>
-</ul>
-<p>This is ideal for:</p>
-<ul>
-<li>regression testing</li>
-<li>validating upgrades</li>
-<li>EM compatibility tests</li>
-<li>change detection across REDCap versions</li>
-</ul>
-<hr>
-<h2>🚧 <strong>5.3 Avoid Resetting Mid-Suite</strong></h2>
-<p>Mid-suite resets may break:</p>
-<ul>
-<li>session state</li>
-<li>cookies</li>
-<li>chained RSVC tests</li>
-<li>EM initialization</li>
-<li>expected project existence</li>
-</ul>
-<p>If resetting mid-suite is absolutely required:</p>
-<ol>
-<li>Re-authenticate</li>
-<li>Recreate or validate required projects</li>
-<li>Reinitialize Cypress state</li>
-</ol>
-<hr>
-
-<h1>🧭 <strong>7. Decision Rule: Mocks vs. Real Endpoints</strong></h1>
+<h1>🧭 <strong>5. Decision Rule: Mocks vs. Real Endpoints</strong></h1>
 <h3><strong>Use Mocks When Testing:</strong></h3>
 <ul>
 <li>UI behavior</li>
