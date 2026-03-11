@@ -81,13 +81,14 @@ These tests verify system correctness, not just UI behavior.
 
 ### 🌋 4.3 Risks of Real Endpoint Testing
 
-Slow Execution
+**Slow Execution**
 Real DB and API operations are slower.
-Mitigation:
+
+**Mitigation:**
 - Only use when validating integration
 - Push most logic to mocked tests
 
-Connection Available
+**Connection Available**
 Might not be possible to connect
 
 
