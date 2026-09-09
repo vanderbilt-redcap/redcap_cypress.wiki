@@ -263,7 +263,7 @@ When sharing this pipeline externally:
 
 - Dockerfile paths for app and test images
 - Compose service list and versions
-- Test command 
+- "All The Things" Test command : 
 
 ```
 docker compose exec -T \
