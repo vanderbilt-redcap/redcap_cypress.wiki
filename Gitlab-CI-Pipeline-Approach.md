@@ -82,6 +82,144 @@ Save yourself the headache!
 - Execute unit and end-to-end tests.
 - Collect artifacts (coverage, logs, screenshots) and always tear down services.
 
+
+```
+# .gitlab-ci.yml (Generic Documentation Template)
+
+image: docker:26
+
+default:
+  # Optional: set in CI/CD variables, or replace directly
+  tags:
+    - ${RUNNER_TAG:-docker-dind}
+
+services:
+  - name: docker:dind
+
+variables:
+  # DinD
+  DOCKER_TLS_CERTDIR: ""
+  # Uncomment for some runner setups:
+  # DOCKER_HOST: tcp://docker:2375
+
+  # Image naming
+  APP_IMAGE: ${CI_REGISTRY_IMAGE}/app
+  CYPRESS_IMAGE: ${CI_REGISTRY_IMAGE}/cypress
+
+  # Reusable module paths
+  MODULE_SLUG: your-module_v1.0.0
+  MODULE_DIR: /var/www/html/modules/${MODULE_SLUG}/
+  MODULE_DIR_CYPRESS: /redcap_source/modules/${MODULE_SLUG}/
+
+  # Optional source repos (placeholder values)
+  UPSTREAM_CYPRESS_REPO: https://github.com/example/redcap_cypress.git
+  UPSTREAM_DOCKER_REPO: https://github.com/example/redcap_docker.git
+  UPSTREAM_SOURCE_REPO: https://git.example.org/group/redcap-source.git
+  UPSTREAM_SOURCE_REF: main
+
+stages:
+  - build
+  - test
+
+build_containers:
+  stage: build
+  script:
+    - apk add --no-cache jq
+    # Choose your tag source strategy
+    - VERSION_TAG=$(jq -r '.redcap_version' automated-tests/ci-files/cypress.env.json)
+    - echo "Building for tag: ${VERSION_TAG}"
+
+    - echo "$CI_REGISTRY_PASSWORD" | docker login -u "$CI_REGISTRY_USER" --password-stdin "$CI_REGISTRY"
+
+    # Optional: skip rebuild if tag already exists
+    - |
+      APP_EXISTS=false
+      CYPRESS_EXISTS=false
+      docker manifest inspect "${APP_IMAGE}:${VERSION_TAG}" >/dev/null 2>&1 && APP_EXISTS=true
+      docker manifest inspect "${CYPRESS_IMAGE}:${VERSION_TAG}" >/dev/null 2>&1 && CYPRESS_EXISTS=true
+
+    - |
+      if [ "$APP_EXISTS" = "false" ]; then
+        docker build -f Dockerfile -t "${APP_IMAGE}:${VERSION_TAG}" .
+        docker push "${APP_IMAGE}:${VERSION_TAG}"
+      fi
+
+    - |
+      if [ "$CYPRESS_EXISTS" = "false" ]; then
+        docker build -f automated-tests/ci-files/Dockerfile -t "${CYPRESS_IMAGE}:${VERSION_TAG}" .
+        docker push "${CYPRESS_IMAGE}:${VERSION_TAG}"
+      fi
+
+test_with_compose:
+  stage: test
+  needs: ["build_containers"]
+  script:
+    - apk add --no-cache jq
+    - VERSION_TAG=$(jq -r '.redcap_version' automated-tests/ci-files/cypress.env.json)
+    - echo "Testing tag: ${VERSION_TAG}"
+
+    - echo "$CI_REGISTRY_PASSWORD" | docker login -u "$CI_REGISTRY_USER" --password-stdin "$CI_REGISTRY"
+    - docker pull "${APP_IMAGE}:${VERSION_TAG}"
+    - docker pull "${CYPRESS_IMAGE}:${VERSION_TAG}"
+
+    - |
+      cat > docker-compose.yml <<EOF
+      services:
+        app:
+          image: ${APP_IMAGE}:${VERSION_TAG}
+          depends_on: [db]
+
+        db:
+          image: mysql:8.1
+          restart: always
+          tmpfs:
+            - /var/lib/mysql
+
+        mailhog:
+          image: mailhog/mailhog:v1.0.0
+
+        cypress:
+          image: ${CYPRESS_IMAGE}:${VERSION_TAG}
+          working_dir: /redcap_cypress
+          entrypoint: sh -lc "npx wait-on http://app && tail -f /dev/null"
+      EOF
+
+    - docker compose up -d
+    - docker compose ps
+
+    # Readiness check
+    - |
+      for i in $(seq 1 120); do
+        if docker compose exec -T app sh -lc "wget -q -O- http://localhost >/dev/null 2>&1"; then
+          echo "App is ready"
+          break
+        fi
+        [ "$i" -eq 120 ] && echo "App failed readiness check" && exit 1
+        sleep 1
+      done
+
+    # Optional: copy fresh code into containers
+    - docker compose exec -T -u root app rm -rf "$MODULE_DIR" || true
+    - docker compose cp "$CI_PROJECT_DIR/." "app:${MODULE_DIR}"
+    - docker compose exec -T -u root cypress rm -rf "$MODULE_DIR_CYPRESS" || true
+    - docker compose cp "$CI_PROJECT_DIR/." "cypress:${MODULE_DIR_CYPRESS}"
+
+    # Example test command
+    - docker compose exec -T cypress sh -lc 'npx cypress run'
+
+  after_script:
+    - docker compose logs --no-color > compose.log 2>&1 || true
+    - docker compose down -v --remove-orphans || true
+
+  artifacts:
+    when: always
+    paths:
+      - compose.log
+    expire_in: 7 days
+```
+
+
+
 ## 4) Why Compose Is Important in This Pattern
 
 - Tests depend on multiple cooperating services, not a single container.
