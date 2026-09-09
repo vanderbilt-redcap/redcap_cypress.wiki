@@ -30,6 +30,50 @@ It is intentionally generic and excludes institution-specific details.
 
 ### Stage: `test`
 
+
+Example of Cypress version tagged image in container registry
+
+<img width="1335" height="327" alt="Screenshot 2026-09-09 at 9 42 35 AM" src="https://github.com/user-attachments/assets/e4df34cf-fbb6-4418-9fa2-29dc2fb66f1c" />
+
+
+Dockerfile to generate Cypress container to run tests in
+```
+FROM cypress/included:15.13.1
+USER root
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends default-mysql-client chromium curl \
+ && apt-get clean \
+ && rm -rf /var/lib/apt/lists/*
+
+# Drop privileges for runtime/test execution
+USER node
+```
+
+Why this is important?  It's best to use the Cypress images provided to run tests within CI because they come preinstalled with the libraries you need.  Otherwise, if you use a base Linux image, you're going to chase a bunch of package dependencies.  
+
+
+```
+# System dependencies required by Cypress/Chrome
+RUN apt-get update && apt-get install -y \
+git \
+wget \
+curl \
+xvfb \
+libgtk2.0-0 \
+libgtk-3-0 \
+libgbm-dev \
+libnotify-dev \
+libnss3 \
+libxss1 \
+libasound2 \
+libxtst6 \
+xauth \
+chromium \
+&& rm -rf /var/lib/apt/lists/*
+```
+
+Save yourself the headache!
+
 - Pull pre-built images by the exact expected tag.
 - Generate a `docker-compose.yml` at runtime using those image tags.
 - Start service stack (`app`, `db`, optional `mailhog`, `cypress`).
@@ -81,7 +125,38 @@ When sharing this pipeline externally:
 
 - Dockerfile paths for app and test images
 - Compose service list and versions
-- Test commands (`phpunit`, `phpcs`, `cypress run`)
+- Test command 
+
+```
+docker compose exec -T \
+        -e COMMIT_INFO_SHA="$COMMIT_INFO_SHA" \
+        -e CYPRESS_RECORD_KEY="$CYPRESS_RECORD_KEY" \
+        -e COMMIT_INFO_BRANCH="$COMMIT_INFO_BRANCH" \
+        -e COMMIT_INFO_MESSAGE="$COMMIT_INFO_MESSAGE" \
+        -e COMMIT_INFO_AUTHOR="$COMMIT_INFO_AUTHOR" \
+        -e CI_PIPELINE_ID="$CI_PIPELINE_ID" \
+        -e COMMIT_INFO_EMAIL="$COMMIT_INFO_EMAIL" \
+        -e CI_NODE_INDEX="$CI_NODE_INDEX" \
+        -e CI_NODE_TOTAL="$CI_NODE_TOTAL" \
+        -e CYPRESS_prettyEnabled="true" \
+        cypress \
+        sh -lc '
+          set -e
+          SPEC_CSV=$(find /redcap_source/modules -type f -path "*/automated-tests/*" -name "*.feature" | sort | awk "((NR - 1) % ${CI_NODE_TOTAL}) == (${CI_NODE_INDEX} - 1)" | paste -sd, -)
+
+          if [ -z "$SPEC_CSV" ]; then
+            echo "No feature specs assigned to shard ${CI_NODE_INDEX}/${CI_NODE_TOTAL}"
+            exit 0
+          fi
+
+          echo "Running shard ${CI_NODE_INDEX}/${CI_NODE_TOTAL} with specs:"
+          printf "%s\n" "$SPEC_CSV" | tr "," "\n"
+          
+          npx cypress run --record --key "$CYPRESS_RECORD_KEY" --spec "$SPEC_CSV" --tag "$COMMIT_INFO_SHA"
+          
+        '
+```
+
 - Trigger rules (`merge_requests`, branches, tags)
 - Artifact retention period and report formats
 
