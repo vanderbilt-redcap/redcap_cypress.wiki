@@ -33,7 +33,7 @@ It is intentionally generic and excludes institution-specific details.
 
 Example of Cypress version tagged image in container registry
 
-<img width="1335" height="327" alt="Screenshot 2026-09-09 at 9 42 35 AM" src="https://github.com/user-attachments/assets/e4df34cf-fbb6-4418-9fa2-29dc2fb66f1c" />
+<img alt="Screenshot 2026-09-09 at 9 42 35 AM" src="https://github.com/user-attachments/assets/e4df34cf-fbb6-4418-9fa2-29dc2fb66f1c" />
 
 
 Dockerfile to generate Cypress container to run tests in
