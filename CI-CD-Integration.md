@@ -5,6 +5,9 @@ This section outlines modern continuous integration and delivery (CI/CD) best pr
 
 It blends industry‑standard Cypress E2E strategies with REDCap‑specific constraints, such as strict environment determinism and database state control.
 
+Below is an example GitLab CI Pipeline:
+https://github.com/vanderbilt-redcap/redcap_cypress/wiki/Gitlab-CI-Pipeline-Approach
+
 ---
 
 ## 1. Run All Tests in Headless Mode
